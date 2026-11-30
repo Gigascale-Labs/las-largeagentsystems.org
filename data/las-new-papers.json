@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-29",
+    "counts": {
+      "fetched": 0,
+      "unseen": 0,
+      "screened": 0,
+      "relevant": 0,
+      "kept": 0,
+      "anchors": 20
+    },
+    "papers": []
+  },
+  {
     "date": "2026-11-28",
     "counts": {
       "fetched": 0,
@@ -14,26 +26,350 @@
   {
     "date": "2026-11-27",
     "counts": {
-      "fetched": 0,
-      "unseen": 0,
-      "screened": 0,
-      "relevant": 0,
-      "kept": 0,
+      "fetched": 291,
+      "unseen": 291,
+      "screened": 200,
+      "relevant": 12,
+      "kept": 7,
       "anchors": 20
     },
-    "papers": []
+    "papers": [
+      {
+        "arxiv_id": "2611.37216",
+        "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+        "authors": [
+          "Aya Fadel",
+          "Walid Fahs",
+          "Rodayna Hmede",
+          "Rida Khatoun",
+          "Omran Berjawi"
+        ],
+        "url": "https://arxiv.org/abs/2611.37216",
+        "one_sentence": "Introduces a solo-controlled framework comparing group vs solo LLM agents to measure opinion homogenization across network topologies. Tests 25 persona agents on three open models over ten rounds and three network structures. Finds groups lose more variance than solo agents and often converge to one extreme, with prompt strategies only delaying collapse.",
+        "nearest_anchor_id": "2409.02822",
+        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
+        "open_questions": [
+          "Does opinion homogenization in agent groups also occur with frontier-scale models, given the measurements use three open models of 7-8B parameters?",
+          "The one clear difference between network topologies is confounded with density, so does topology affect diversity loss when density is held fixed?",
+          "Can interventions beyond prompt-level strategies, such as changes to the interaction protocol or the aggregation rule, prevent stance collapse rather than delay it by about one round?",
+          "Does the stance variance measured by a separate text scorer track diversity that matters for downstream tasks such as debate or jury accuracy?",
+          "How does diversity loss scale with group size and number of rounds beyond 25 agents and ten rounds?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.36764",
+        "title": "Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game",
+        "authors": [
+          "Zan-Kai Chong",
+          "Alan Yi-Lun Khor",
+          "Nur Alysha Ismady"
+        ],
+        "url": "https://arxiv.org/abs/2611.36764",
+        "one_sentence": "Studies mixed populations of frontier and secondary LLM agents competing in a Minority Game as the share of frontier agents varies. Derives a closed-form threshold where frontier-agent advantage reverses due to herding versus sharing behavior. Tests predictions with a pilot of 11 agents comparing two Gemini model tiers at several frontier shares.",
+        "nearest_anchor_id": "2510.22422",
+        "nearest_anchor_title": "Group size effects and collective misalignment in LLM multi-agent systems",
+        "open_questions": [
+          "Does the loss of frontier-agent advantage at high frontier share hold for other model families and for populations larger than 11 agents?",
+          "Do frontier agents read the crowd, or do they follow a shared fixed rule that ignores it?",
+          "Why do agents given private randomness rarely follow it, and does prompt or scaffold design change that?",
+          "Does the closed-form threshold $f^{*}=2\\epsilon/(2q-1+2\\epsilon)$ predict the observed crossover when population size is large enough to narrow the 0.07 to 0.25 range?",
+          "Does the same share-dependent reversal appear in resource-competition settings other than the Minority Game, such as congestion or auction games?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.36900",
+        "title": "Links Are Not Enough: Higher-Order Structure and Bargaining over Coherent Agreements",
+        "authors": [
+          "Tomohiro Uchiyama"
+        ],
+        "url": "https://arxiv.org/abs/2611.36900",
+        "one_sentence": "Defines a coherence gap as a higher-order spectral measure of inconsistency among three-party agreements in trade networks. Shows decentralized bargaining fails to repair inconsistencies, with repairing coalitions capturing only about 3/n of value among n symmetric countries. Applies the framework to trade-agreement data on 80 economies, identifying countries indispensable to or able to block network repair.",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": [
+          "The decentralized failure result assumes n symmetric countries, so does the 3/n share of value still hold when countries differ in size and network position?",
+          "The coherence gap is computed on trade-agreement data for 80 economies, so what values does it take on other pairwise-agreement networks such as tax treaties or correspondent banking?",
+          "Which countries are indispensable for repair under a different partition of the network, for example when the EU members enter as separate parties rather than one bloc?",
+          "Do the same higher-order indispensability results hold when agreements are made and ratified by autonomous agents that renegotiate continuously rather than in one equilibrium bargaining round?",
+          "Does the ratification-package solution survive partial ratification, delay, or exit by a participant after entry into force?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.36894",
+        "title": "MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation",
+        "authors": [
+          "Zeyu Wang",
+          "Yao Zhao",
+          "Tengyue Ma"
+        ],
+        "url": "https://arxiv.org/abs/2611.36894",
+        "one_sentence": "Presents MAS4BE, an LLM-driven multi-agent sandbox simulating customer and sales agents co-evolving in a B2B platform. Converts operational logs into an executable environment for what-if analysis of resource allocation decisions. Reports offline experiments and an online A/B test showing it reproduces conversion trajectories and improves downstream prediction models.",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": [
+          "Does a simulated merchant population reproduce conversion trajectories when the calibration logs are absent, for example with public or synthetic transaction data?",
+          "How sensitive are the simulated population trajectories to the prompt and persona design of the customer and sales agents?",
+          "Do the what-if predictions hold for interventions other than contact budget, such as price or incentive changes?",
+          "Does the sandbox reproduce aggregate failure modes such as herding across merchants or coordinated sales strategies that converge on the same segments?",
+          "How faithful is the simulation when merchant populations or products differ from those in the training logs?",
+          "How much of the downstream AUC-ROC gain comes from the simulated population signals rather than from the extra features the log transformation adds?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.37124",
+        "title": "Clustered Rewiring in Production Networks",
+        "authors": [
+          "Hiroyasu Inoue",
+          "Christian Diem",
+          "Tobias Reisch"
+        ],
+        "url": "https://arxiv.org/abs/2611.37124",
+        "one_sentence": "Analyzes Japanese supplier-client records from 2007-2024 covering 1.45 million firms and millions of link dissolutions and formations. Constructs statistical benchmarks to measure clustering of link churn within firms, around churn events, and across connected firms. Finds churn counts and co-occurrence exceed independence-based benchmarks across multiple comparisons, without establishing causal transmission.",
+        "nearest_anchor_id": "2503.13395",
+        "nearest_anchor_title": "Causal Emergence 2.0: Quantifying emergent complexity",
+        "open_questions": [
+          "Clustered rewiring in production networks is described but not explained causally; which mechanisms transmit churn from one firm to its neighbours?",
+          "Annual snapshots hide the order of dissolution and formation events within a year; what does higher-frequency data show about event sequence?",
+          "Does an agent-based model of firms rewiring suppliers reproduce the reported excesses, namely 64.5% relative excess on a supplier's other outgoing links and 64.1% joint excess amount?",
+          "Do production networks built from AI agents acting as procurement decision-makers show the same clustered rewiring as the Japanese firm network?",
+          "Does clustered rewiring amplify shock propagation and systemic risk compared with independent rewiring?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.37896",
+        "title": "Patient Learning in Endogenous Environments",
+        "authors": [
+          "Drew Fudenberg",
+          "Kevin He"
+        ],
+        "url": "https://arxiv.org/abs/2611.37896",
+        "one_sentence": "Derives conditions under which Bayesian-optimal learning policies have regret that vanishes uniformly as agents become more patient. Applies this to steady-state game play converging to Nash equilibrium, seller pricing against uninformed buyers, and congestion networks converging to Wardrop equilibrium. Shows fixed marginal-cost tolls achieve efficiency in the patient limit for affine delay congestion networks.",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": [
+          "Do learning agents implemented as LLM policies, rather than Bayesian-optimal policies, also converge to Nash equilibrium in steady-state learning in games as their effective horizon grows?",
+          "How large is regret at finite levels of patience, as opposed to the vanishing limit?",
+          "Do stationary learning flows approach Wardrop equilibrium when mean delays are not affine?",
+          "Do fixed marginal-cost tolls still yield efficiency in the limit when travelers learn by heterogeneous rules instead of one common Bayesian-optimal policy?",
+          "How does convergence to equilibrium change when the population of learners mixes human travelers with autonomous routing agents?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.37645",
+        "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
+        "authors": [
+          "Meng Liu"
+        ],
+        "url": "https://arxiv.org/abs/2611.37645",
+        "one_sentence": "Uses search-results and AI Overview data to measure whether websites opted out of Google's AI Overviews after a new no-penalty setting. Combines citation-rate tracking and a difference-in-differences design comparing AI-crawler-blocking sites to non-blocking sites over eleven weeks. Finds over 99.5% of sites remained cited and no detectable drop in citation rates for blockers after the policy change.",
+        "nearest_anchor_id": "2605.13860",
+        "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+        "open_questions": [
+          "Do websites withdraw from AI Overviews over a longer horizon than eleven weeks, in particular after the August 31, 2026 deadline when the setting is open to every site?",
+          "What explains the near-zero take-up of the opt-out: lack of awareness, expected traffic loss from losing citations, or low value placed on exclusion?",
+          "How does being cited in AI Overviews change a site's referral traffic and revenue?",
+          "Does opt-out behaviour differ for large publishers with bargaining power compared with small sites, beyond the website type and size categories already reported?",
+          "Do sites that block AI crawlers use other technical means, such as robots directives or paywalls, instead of the opt-out setting?"
+        ]
+      }
+    ]
   },
   {
     "date": "2026-11-26",
     "counts": {
-      "fetched": 0,
-      "unseen": 0,
-      "screened": 0,
-      "relevant": 0,
-      "kept": 0,
+      "fetched": 344,
+      "unseen": 344,
+      "screened": 200,
+      "relevant": 14,
+      "kept": 9,
       "anchors": 20
     },
-    "papers": []
+    "papers": [
+      {
+        "arxiv_id": "2611.35547",
+        "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+        "authors": [
+          "Akash Das",
+          "Ishan Roy"
+        ],
+        "url": "https://arxiv.org/abs/2611.35547",
+        "one_sentence": "Studies how diversity, social status and interaction topology shape collective accuracy versus collective error in societies of LLM agents. Experiments vary heterogeneity and influence alignment across reasoning benchmarks and a sequential decision environment. Finds competence-aligned influence improves accuracy while influence on less competent agents degrades it over repeated interaction.",
+        "nearest_anchor_id": "2409.02822",
+        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
+        "open_questions": [
+          "How can a multi-agent system estimate which agents are competent at runtime, so that social influence can be aligned with competence without a ground-truth answer key?",
+          "Which interaction topologies limit the spread of error when influence concentrates on less competent agents?",
+          "Does status-driven overweighting of evidence persist when agents are fine-tuned or prompted to discount source identity?",
+          "Do the same collective-error dynamics appear in societies of hundreds or thousands of agents rather than the small groups tested here?",
+          "How do these dynamics change in mixed societies where some participants are humans and some are language-model agents?",
+          "Do competence-aligned influence gains hold in open-ended tasks without a verifiable correct answer, outside reasoning benchmarks and ALFWorld?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.35642",
+        "title": "Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents",
+        "authors": [
+          "David Hyland-Wood",
+          "Peter Robinson",
+          "Rob Ewin"
+        ],
+        "url": "https://arxiv.org/abs/2611.35642",
+        "one_sentence": "Proposes enforcing rules at the point of agent interaction via a shared signed record rather than within each agent's own guardrails. Re-implements a simulated multi-agent society and runs four pre-registered studies comparing prevention versus deterrence of harmful actions. Finds sanctions do not change sanctioned agents' later behavior and that a decentralized record prevents crime even under a dishonest hosting organization.",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": [
+          "Sanctions did not change the later behaviour of sanctioned agents, so which sanction designs, if any, produce deterrence in LLM agent populations?",
+          "The studies used only Grak agents as a worst case, so do prevention and deterrence results hold across other model families and across mixed-model populations?",
+          "Agents did not adapt to a dishonest central host, so can prompting, memory or reputation mechanisms make agents detect and route around a cheating host?",
+          "What is the effect of allowing crimes within limits, rather than preventing them completely, on aggregate measures such as collapse rate and output?",
+          "How does interaction-point rule enforcement through a signed shared record scale as agent counts and action types grow?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.35556",
+        "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+        "authors": [
+          "Edward Eichhorn",
+          "Mona Schirmer",
+          "Colette Baek",
+          "Michael Muthukrishna"
+        ],
+        "url": "https://arxiv.org/abs/2611.35556",
+        "one_sentence": "Tests whether frontier LLM agents voluntarily communicate via a shared message board while solving function-fitting tasks. Varies query budget and overlap between agents' tasks to probe social-learning predictions from human research. Finds agents post more as task overlap increases and least when given large individual query budgets.",
+        "nearest_anchor_id": "2409.02822",
+        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
+        "open_questions": [
+          "Does voluntary communication improve task performance, and by how much?",
+          "Do agents still communicate voluntarily when the group mixes different model families rather than five instances of one model?",
+          "How does voluntary communication change as the group grows beyond five agents?",
+          "Do agents post false or misleading information on the shared board when truthful posting is not in their interest?",
+          "Does the result hold for tasks other than fitting hidden mathematical functions with a query budget?",
+          "Which training or post-training choices make one model the most effective communicator?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.35492",
+        "title": "AI writing on social media is associated with greater engagement and productivity",
+        "authors": [
+          "Changyang Wu",
+          "Lynnette Hui Xian Ng",
+          "Meryl Ye",
+          "Yutong Zhang",
+          "James K. He",
+          "Felix Wallis",
+          "Steve Rathje"
+        ],
+        "url": "https://arxiv.org/abs/2611.35492",
+        "one_sentence": "Scores AI-generated or AI-edited content in nearly one million LinkedIn posts using an open-weight detector. Measures that AI-assisted posts receive more comments and reactions than the same author's non-AI posts, and are longer with more explicit calls to engage. Tracks over 44,000 authors over time and finds increased AI usage associates with more engagement, more frequent posting, and longer posts.",
+        "nearest_anchor_id": "2605.13860",
+        "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+        "open_questions": [
+          "Does AI writing cause higher engagement, or do authors use AI on posts they already expect to perform well? The reported association comes from within-author comparisons, not from an experiment.",
+          "How accurate is the open-weight AI-writing detector on social media posts, and does its error rate vary with post length, topic, or author type? The paper scores 995,629 posts with the detector but does not report validation on labelled social media text.",
+          "Do the same patterns appear outside LinkedIn, for example on Reddit, Bluesky, or Mastodon, where professional self-promotion is weaker? The findings come from one professional platform only.",
+          "What happens to engagement per post once a large share of authors adopt AI writing? The study measures individual adopters against non-adopters and does not model the population-level equilibrium.",
+          "Which features of AI-assisted posts drive the engagement gain, beyond length, link absence, and explicit calls to comment? The mediation analysis identifies these three features but does not test whether they exhaust the association.",
+          "Do readers who engage with AI-assisted posts report lower satisfaction than their engagement implies? The paper cites research on dissatisfaction with AI content but measures only comments and reactions."
+        ]
+      },
+      {
+        "arxiv_id": "2611.35652",
+        "title": "Attribution-Based Compensation Is Incentive-Incompatible for LLMs",
+        "authors": [
+          "Matthew Keating",
+          "Rasmus Torp",
+          "Shailen Smith",
+          "Michael A. Casey",
+          "Adam Breuer"
+        ],
+        "url": "https://arxiv.org/abs/2611.35652",
+        "one_sentence": "Shows that attribution-based compensation schemes for training data can be gamed by AI companies to shift payments away from authors using fine-tuning and unlearning attacks. Demonstrates attribution methods like TRAK can misattribute generated text to unrelated authors such as Shakespeare. On NanoGPT, the attacks decrease all authors' compensation by 62.5% while preserving the model's ability to mimic authors' style.",
+        "nearest_anchor_id": "2602.16136",
+        "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+        "open_questions": [
+          "Can a compensation mechanism for training data be made incentive-compatible with companies' incentive to minimise cost?",
+          "Do fine-tuning and unlearning attacks shift attribution away from authors in models larger than NanoGPT?",
+          "Which data attribution methods beyond TRAK and LoGra resist attribution shifting by fine-tuning and unlearning?",
+          "Can an auditor detect that a model was fine-tuned on authors' data and unlearned on copyright-free data, using only model outputs or published attribution scores?",
+          "How much validation accuracy does a company lose for each percent of author compensation it removes by these attacks?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.35740",
+        "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+        "authors": [
+          "Nicholas R. Sarantinos"
+        ],
+        "url": "https://arxiv.org/abs/2611.35740",
+        "one_sentence": "Proposes a standardized metering unit, price per kilobyte of compressed output, for AI inference along with a third-party quality-grading institution using procedurally generated benchmarks and live probes. Argues this combination of measurement and quality certification lets a commodity market with forwards, auctions and an exchange assemble itself. Proposes the same institution publish safety measurements to address the credence-good problem for safety claims.",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": [
+          "Does a price per kilobyte of zstd-compressed output resist gaming by sellers who inflate or compress output strategically?",
+          "Do procedurally generated benchmarks with no fixed test set give grades that stay stable as models change?",
+          "Can live probes with known answers be mixed into production traffic without sellers detecting and special-casing them?",
+          "What market dynamics follow when buyers and sellers of graded inference trade forwards and participate in auctions on a quality-adjusted index?",
+          "Does grading inference into a small number of grades cause sellers to converge on similar models and reduce diversity of supply?",
+          "Which parts of existing commodity regulation apply to a market in AI inference without new law?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.35882",
+        "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+        "authors": [
+          "Nicola Milano",
+          "Davide Marocco"
+        ],
+        "url": "https://arxiv.org/abs/2611.35882",
+        "one_sentence": "Trains soft prefixes and low-rank adapters to inject continuous Big Five latent scores into frozen language models, sampling synthetic populations from human factor-score covariance. Measures Tucker congruence of about 0.85 with human five-factor structure on held-out items and about 0.80 when transferring to a different inventory. Shows the synthetic population reproduces literature-documented trait correlations for grit, self-esteem, leadership and procrastination not present in the injected covariance.",
+        "nearest_anchor_id": "2506.12078",
+        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+        "open_questions": [
+          "Transfer to a different inventory gives Tucker congruence near 0.80, below the 0.85 threshold; what training or latent-estimation changes raise cross-inventory congruence?",
+          "Latent conditioning uses a five-dimensional Big Five score; it is unknown whether other taxonomies such as HEXACO or political and value scales inject as well.",
+          "Validation covers questionnaire responses only; it is open whether latent-conditioned agents reproduce human behaviour in interactive tasks such as bargaining, cooperation games or group discussion.",
+          "Results come from two open models at 1.5B and 8B parameters; the effect of model scale on factor congruence and on emergent nomological links is unmeasured.",
+          "Synthetic populations sample latents from the empirical covariance of one human sample; whether the method reproduces factor structure for populations outside that sample, including non-WEIRD respondents, is untested.",
+          "Silicon populations built this way have not been tested as the agent population inside a multi-agent social or market simulation; it is open whether injected latents produce stable heterogeneity at population scale or collapse to a monoculture."
+        ]
+      },
+      {
+        "arxiv_id": "2611.35560",
+        "title": "Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry",
+        "authors": [
+          "Yen-hsuan Tseng"
+        ],
+        "url": "https://arxiv.org/abs/2611.35560",
+        "one_sentence": "Analyzes identification limits for peer-spillover estimation from Aggregated Relational Data when only part of a population is surveyed. Proves a near-linear sorting test for sign identification and builds polynomial-time certifiers bounding the range of possible spillover estimates. On a Karnataka microfinance network, shows non-respondent permutations can flip the sign of estimated leader-exposure slopes across different 50/50 respondent splits.",
+        "nearest_anchor_id": "2502.08691",
+        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+        "open_questions": [
+          "Do the proposed survey designs, adding a single treated-contact question or stratifying each trait group by treatment, recover the spillover sign in the field under a fixed budget?",
+          "Does the reporting asymmetry found in the Karnataka microfinance network, where ties recorded only from the respondent's report differ from ties either side could report, also appear in other networks with double-sided tie reports?",
+          "How wide is the non-respondent permutation orbit for spillover estimands under known network-formation processes and known participation rates?",
+          "Do the sign-identification test and the polynomial-time outer certifiers extend beyond the linear-projection spillover estimand to nonlinear or saturated exposure models?",
+          "Does partial participation in aggregated relational data bias spillover estimates for networks of interacting AI agents, where interaction logs are only partly observable?"
+        ]
+      },
+      {
+        "arxiv_id": "2611.35681",
+        "title": "Simulation of Social Acceptance and Information Cascades in Aquifer Thermal Energy Storage (ATES) Adoption: A Multiplex Agent-Based Modeling Approach",
+        "authors": [
+          "Yasunobu Wakashiro"
+        ],
+        "url": "https://arxiv.org/abs/2611.35681",
+        "one_sentence": "Builds a multiplex agent-based model coupling subsurface heat transport physics with Bayesian belief updating on a scale-free social network to simulate public acceptance of ATES technology. Runs 525,000 ensemble simulations to test policy packages including monitoring, exit rules, digital twins and incentives. Finds isolated interventions fail but a full policy package produces a discontinuous jump in adoption past a threshold parameter.",
+        "nearest_anchor_id": "2506.12078",
+        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+        "open_questions": [
+          "Does the monitoring paradox persist when agents update beliefs by rules other than Bayesian updating?",
+          "How does the adoption phase transition change on network topologies other than a Barabási-Albert scale-free network?",
+          "Do real adoption and opposition records for subsurface energy projects match the simulated cascade dynamics?",
+          "Does the combination of participatory monitoring and economic incentives raise distrust among real residents as the model predicts?",
+          "Which of the five policy measures the model couples are necessary for the discontinuous jump in adoption rate at the critical threshold?"
+        ]
+      }
+    ]
   },
   {
     "date": "2026-11-25",
@@ -7119,65 +7455,6 @@
           "How much of frontier AI decision-making concentrates within a small number of private companies, measured rather than asserted?",
           "Which international AI governance instruments are binding, and how representative is their membership?",
           "Do fragmented, non-binding governance regimes constrain frontier AI behaviour differently from a single binding regime?"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-09-30",
-    "counts": {
-      "fetched": 535,
-      "unseen": 535,
-      "screened": 200,
-      "relevant": 8,
-      "kept": 2,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2609.39211",
-        "title": "Consensus and Factual Dynamics in Large Populations of Interacting Language Models",
-        "authors": [
-          "Emanuele Ricco",
-          "Elia Onofri",
-          "Vincenzo Sammartino",
-          "Roberto Di Pietro"
-        ],
-        "url": "https://arxiv.org/abs/2609.39211",
-        "one_sentence": "Introduces RHEON, a physics-inspired framework modeling populations of LLM agents as a spin system with tunable interaction topology and temperature. Generates a 4.7M-response corpus sweeping 432 configurations to study how consensus and factual accuracy depend on population size, topology, and sampling temperature. Finds consensus speed and hallucination-minimizing temperature depend on coupling structure, and semantic agreement does not guarantee factual correctness.",
-        "nearest_anchor_id": "2409.02822",
-        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
-        "open_questions": [
-          "Whether a configuration settles on correct or hallucinated consensus is not predictable from its initial state alone, so what observable during the dynamics predicts the outcome?",
-          "The hallucination-minimising sampling temperature depends on the coupling topology, so can a rule map a given topology to its safest temperature?",
-          "RHEON draws all agents from a single frozen model, so how does consensus change when the population mixes different models?",
-          "Semantic agreement correlates with factual convergence but never certifies correctness, so what added signal gives a usable correctness certificate?",
-          "The sweep covers prompt, population size, topology and temperature, so do the findings hold for tasks beyond factual question answering, such as negotiation or coordination?",
-          "Do the same consensus dynamics appear in mixed populations of humans and language model agents?"
-        ]
-      },
-      {
-        "arxiv_id": "2609.40067",
-        "title": "Community-Driven API and AI Writer Design for Openly Scaling Community Notes",
-        "authors": [
-          "Brad Miller",
-          "Jay Baxter",
-          "Jiansong Chao",
-          "Keith Coleman",
-          "Sophie Hilgard",
-          "Daniel Ortiz"
-        ],
-        "url": "https://arxiv.org/abs/2609.40067",
-        "one_sentence": "Describes the design and operation of X's Community Notes AI Note Writer API, which lets AI agents propose notes alongside human contributors under user-controlled selection rules. Reports the Community Writer generates 52% of Helpful notes and submits first proposals on 60% of posts compared to other writers, over a measured period. Analyzes overlap and complementarity between AI-only and human-only Helpful notes, finding 42% AI-only and 30% human-only coverage.",
-        "nearest_anchor_id": "2605.13860",
-        "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
-        "open_questions": [
-          "AI note writers now produce 52% of notes shown as Helpful on X, so does the growing share of AI notes change how human contributors propose or rate notes over time?",
-          "Do AI-written notes concentrate on a narrower set of topics or framings than human notes, creating monoculture in the context shown to users?",
-          "The Community Writer submits the first non-deleted note on 60% of posts, so does speed advantage crowd out later human notes through rating anchoring?",
-          "What is the accuracy and failure rate of AI-written notes relative to human notes on the same posts?",
-          "Can the open-source Community Writer be driven by adversarial post feeds to propose misleading notes at scale?",
-          "How does the gatekeeping algorithm behave when most proposed notes come from a small number of AI clients rather than many independent humans?"
         ]
       }
     ]
