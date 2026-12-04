@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-12-03",
+    "counts": {
+      "fetched": 396,
+      "unseen": 396,
+      "screened": 200,
+      "relevant": 11,
+      "kept": 4,
+      "anchors": 20
+    },
+    "papers": [
+      {
+        "arxiv_id": "2612.04885",
+        "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+        "authors": [
+          "Martin Lukk",
+          "Neemias B. da Silva",
+          "Ali Sutani",
+          "Abhishek Moturu",
+          "Harris Yang",
+          "Daniel Silver",
+          "Thiago H. Silva",
+          "Matt Ratto"
+        ],
+        "url": "https://arxiv.org/abs/2612.04885",
+        "one_sentence": "Tests how three LLMs represent demographically defined population groups across seven topic areas against ten real surveys. Finds group-specific answers are often less accurate than simply assigning the survey average to every group. Reports models are less accurate for disadvantaged groups and either compress or exaggerate between-group differences depending on topic.",
+        "nearest_anchor_id": "2502.08691",
+        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+        "open_questions": [
+          "Persona prompting is the only elicitation method tested, so it stays open whether fine-tuning, retrieval of survey data, or other prompting schemes reduce group-level error.",
+          "Models distort the same group in divergent ways on the same question, and it is unknown whether aggregating several models recovers the real group distribution.",
+          "Accuracy is lower for disadvantaged groups, and the cause of that gap is unexplained.",
+          "The study covers the contemporary U.S. and Canada, so it stays open whether the same compression and exaggeration patterns hold for other countries and languages.",
+          "Group-level misrepresentation is measured on isolated survey answers, and its effect on multi-agent population simulations built from such personas is untested."
+        ]
+      },
+      {
+        "arxiv_id": "2612.06041",
+        "title": "Algorithmic Amplification on X before National Elections in Europe",
+        "authors": [
+          "Tabia Tanzin Prama",
+          "Vishal Kalakonnavar",
+          "Paul Krauß",
+          "Przemyslaw A. Grabowicz"
+        ],
+        "url": "https://arxiv.org/abs/2612.06041",
+        "one_sentence": "Audits X's 'For You' feed algorithm before German and Polish 2025 elections using recorded feed appearances of politicians. Finds right-wing and far-right accounts, including the platform owner, appear disproportionately. Uses explainable AI to show ideological extremes receive amplification beyond their posting activity after accounting for post and account features.",
+        "nearest_anchor_id": "2605.13860",
+        "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+        "open_questions": [
+          "The audit records feed appearances of politicians' posts on X before two 2025 elections, but does not measure how exposure changes user opinion or voting.",
+          "Does the amplification of parties at the ideological extremes persist on X outside election periods and in other countries?",
+          "The paper attributes changes to platform updates after the 2022 ownership change of X, but does not test that link directly.",
+          "How do audited feed appearances on X compare with those on other platforms using default algorithmic feeds?",
+          "Which explainable AI methods give stable estimates of algorithmic amplification once post and account characteristics are controlled?",
+          "Would populations of autonomous agents browsing a simulated ranking feed reproduce the overrepresentation of extreme parties found in the audit?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.05544",
+        "title": "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research",
+        "authors": [
+          "Jinyi Ye",
+          "Sunav Choudhary",
+          "Ishita Dasgupta",
+          "Mustafa Doga Dogan"
+        ],
+        "url": "https://arxiv.org/abs/2612.05544",
+        "one_sentence": "Builds a matched human-synthetic framework testing what human data improves LLM-based synthetic audience fidelity for marketing. Uses 1,051 human survey records across 39 marketing creatives and responses from two multimodal LLMs. Finds behavioral attributes raise individual fidelity and small human samples of 25-200 respondents calibrate population-level estimates.",
+        "nearest_anchor_id": "2502.08691",
+        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+        "open_questions": [
+          "Does calibration from small human samples transfer to domains other than software marketing creatives?",
+          "The framework uses two multimodal LLMs; how much do individual and population fidelity vary across other model families and sizes?",
+          "Which context-relevant behavioral attributes raise individual fidelity most, and can they be inferred without collecting new human records?",
+          "Synthetic audiences answer surveys in isolation; how does fidelity change when synthetic respondents interact with each other before responding?",
+          "How does compression and distortion in population estimates behave at human sample sizes below 25 or above 200?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.05848",
+        "title": "Large Language Models for Computational Social Science",
+        "authors": [
+          "Fengli Xu",
+          "Chenyang Shao",
+          "Lin Chen",
+          "Qingbin Zeng",
+          "Zhilong Chen",
+          "Nicholas Sukiennik",
+          "Jingyi Wang",
+          "Chen Gao",
+          "Huandong Wang",
+          "Jianxun Lian",
+          "Qingguo Meng",
+          "Xing Xie",
+          "Yong Li",
+          "James Evans"
+        ],
+        "url": "https://arxiv.org/abs/2612.05848",
+        "one_sentence": "Surveys four roles LLMs play in computational social science: simulated subjects, research assistants, hypothesis collaborators, and evaluators. Covers applications across sociology, political science, psychology, economics and related fields. Identifies open challenges in causal inference and reproducing social complexity.",
+        "nearest_anchor_id": "2502.08691",
+        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+        "open_questions": [
+          "How well can LLM agents reproduce social complexity at the population level?",
+          "Which validation benchmarks show that LLM simulations of human behaviour match real populations rather than stereotypes?",
+          "Can LLMs support causal inference in social science, given that they reproduce correlations without identifying causal structure?",
+          "How should social science study a population that is itself saturated with AI agents, where agents are both tool and subject?",
+          "What privacy and misinformation harms follow from using LLMs as simulated research subjects?"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "counts": {
       "fetched": 338,
@@ -7798,38 +7910,6 @@
           "The development panel is sixteen purposively selected countries, so it is open whether anchor transfer holds across the full Global Preferences Survey country set.",
           "The evaluation scores single survey items, so it is open whether anchored agents keep the declared aggregate signal when they interact with each other in a simulated population.",
           "The construction uses discrete signs of six coordinates as labels, so it is open whether continuous anchors give closer agreement with human scores than sign labels."
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-04",
-    "counts": {
-      "fetched": 277,
-      "unseen": 277,
-      "screened": 200,
-      "relevant": 14,
-      "kept": 1,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2610.05041",
-        "title": "Communication Shapes Collective Inference in Self-Adapting LLM Societies: Evidence from Mafia",
-        "authors": [
-          "Haonan Huang",
-          "Joey Xiao"
-        ],
-        "url": "https://arxiv.org/abs/2610.05041",
-        "one_sentence": "Studies how communication protocols affect collective adversary detection in Mafia games played by societies of 8-100 LLM agents. Runs 7,416 games and compares broadcast, turn-taking, and silent voting across compositions up to 100 players. Finds that adapted strategy notes passed across generations can erode the cues that made communication useful, sometimes lowering performance below societies with no inherited notes.",
-        "nearest_anchor_id": "2409.02822",
-        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
-        "open_questions": [
-          "Does the broadcast advantage over silence hold for models other than claude-haiku-4-5, and in societies that mix models?",
-          "Which content in the inherited strategy notes drives the drop in score after sixty generations?",
-          "Above 100 agents, at what group size and statement budget does communication stop helping adversary identification?",
-          "Do protocols other than simultaneous broadcast and turn-taking, such as moderated speaking or subgroup discussion, restore the identification advantage at 70 players?",
-          "Do human groups playing the same Mafia protocols also lose the role-announcement cue as they adapt?"
         ]
       }
     ]
