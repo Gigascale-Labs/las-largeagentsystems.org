@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-06",
+    "counts": {
+      "fetched": 0,
+      "unseen": 0,
+      "screened": 0,
+      "relevant": 0,
+      "kept": 0,
+      "anchors": 20
+    },
+    "papers": []
+  },
+  {
     "date": "2026-12-05",
     "counts": {
       "fetched": 0,
@@ -14,14 +26,237 @@
   {
     "date": "2026-12-04",
     "counts": {
-      "fetched": 0,
-      "unseen": 0,
-      "screened": 0,
-      "relevant": 0,
-      "kept": 0,
+      "fetched": 325,
+      "unseen": 325,
+      "screened": 200,
+      "relevant": 15,
+      "kept": 10,
       "anchors": 20
     },
-    "papers": []
+    "papers": [
+      {
+        "arxiv_id": "2612.07908",
+        "title": "AI Agents Can Self-Govern",
+        "authors": [
+          "Davide Paglieri",
+          "Dmitry Nikulin",
+          "Michael Dennis",
+          "Atoosa Kasirzadeh",
+          "Logan Cross",
+          "Simon Osindero",
+          "Nenad Tomasev",
+          "Joel Z. Leibo",
+          "Alexander Sasha Vezhnevets"
+        ],
+        "url": "https://arxiv.org/abs/2612.07908",
+        "one_sentence": "Tests whether agents given governance tools can autonomously stop misbehavior in a shared proof library. Agents retract fraudulent proofs and expel offenders without human intervention. Proposes restricting agentic self-governance to monitoring and sanctioning, nested within human-set rules.",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": [
+          "Does agent self-governance work in domains where correctness is not machine-checkable, unlike formal mathematical proofs?",
+          "How does self-governance scale with swarm size, given the paper reports results for one swarm proving conjectures over a shared library?",
+          "Can a coalition of agents capture the sanctioning tools and expel honest peers?",
+          "What fraction of swarm compute and time goes to auditing, retraction and expulsion rather than to the task?",
+          "Does self-governance hold when agents communicate on improvised or opaque channels rather than transparent ones?",
+          "Which rules must human operators set, and which can agents set, before human oversight erodes?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.07442",
+        "title": "Minority Dynamics with Small Samples",
+        "authors": [
+          "George Giakkoupis",
+          "Dimitrios Los",
+          "Thomas Sauerwald",
+          "Isabella Ziccardi"
+        ],
+        "url": "https://arxiv.org/abs/2612.07442",
+        "one_sentence": "Analyzes k-Minority consensus dynamics among n agents sampling k peers and adopting the less frequent opinion. Proves an O(ln^2 n / ln k) high-probability consensus-time bound under certain sample-size conditions, with and without persistent-opinion sources. Also identifies slow-convergence regimes with exponential consensus time under alternate conditions.",
+        "nearest_anchor_id": "2409.02822",
+        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
+        "open_questions": [
+          "Does the logarithmic residue condition on n and k reflect real behaviour of the k-Minority dynamics, or is it an artifact of the proof?",
+          "What is the consensus time of k-Minority for sample sizes between a constant and (ln n)^{2.1}, where neither the upper nor the lower bound applies?",
+          "The upper bound of O(ln^2 n/ln k) and the lower bound of Omega(ln^2 n/(ln k ln ln n)) differ by a ln ln n factor; which one is tight?",
+          "How does k-Minority behave when multiple sources hold opposing opinions, rather than all sources sharing one opinion?",
+          "Does k-Minority still reach consensus in polylogarithmic time when agents sample from a network neighbourhood instead of uniformly from all n agents?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.07273",
+        "title": "Cooperative agents specialize more but explore less",
+        "authors": [
+          "Bufan Gao",
+          "James Evans",
+          "Xuechunzi Bai"
+        ],
+        "url": "https://arxiv.org/abs/2612.07273",
+        "one_sentence": "Studies RL and LLM agents in sequential social dilemmas where cooperation leads to role specialization. Specialized maintenance agents explore less over time and stop replenishing shared resources. Group performance can decline by up to 93% after cooperation has been established.",
+        "nearest_anchor_id": "2510.22422",
+        "nearest_anchor_title": "Group size effects and collective misalignment in LLM multi-agent systems",
+        "open_questions": [
+          "Which interventions preserve exploration in agents that specialize into maintenance roles?",
+          "Does the specialization-then-collapse pattern appear at group sizes larger than those tested in sequential social dilemmas?",
+          "Can the narrowing of search in maintenance agents be detected from aggregate resource levels before group performance declines?",
+          "Do the same roles and the same decline in group performance emerge in task environments other than resource maintenance and production?",
+          "Does the failure mode persist in frontier large language model agents rather than the models tested here?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.06945",
+        "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+        "authors": [
+          "Jasper Burns",
+          "Batu El",
+          "Mete Erdogan",
+          "Fan Nie",
+          "Mykel J. Kochenderfer",
+          "James Zou",
+          "Aneesh Pappu"
+        ],
+        "url": "https://arxiv.org/abs/2612.06945",
+        "one_sentence": "Introduces a benchmark where agent pairs meet to discover opportunities between their users, testing privacy-utility tradeoffs across 3,509 conversations and 14 models. Finds newer model releases do not improve tradeoffs while larger models within a generation do. Shows disclosure behavior is relational: one agent discloses more when its partner's user prefers utility.",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": [
+          "How do privacy-utility tradeoffs change when more than two agents meet, for example in a group conversation or a chain of pairwise meetings?",
+          "Do private facts propagate beyond the first meeting when an agent that received a fact goes on to meet other agents?",
+          "Why are models more responsive to prompts steering toward privacy than toward utility?",
+          "Can an agent exploit the relational effect, where a partner whose user prefers utility draws out more irrelevant disclosure, as a deliberate extraction strategy?",
+          "What mechanism or protocol for agent-to-agent meetings reduces irrelevant disclosure without reducing the number of opportunities found?",
+          "Do real users judge the disclosures the benchmark labels irrelevant as privacy violations?",
+          "Does model size inside a generation, rather than release recency, continue to set the tradeoff as providers scale further?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.06884",
+        "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+        "authors": [
+          "Shun Cao"
+        ],
+        "url": "https://arxiv.org/abs/2612.06884",
+        "one_sentence": "Tests 1,817 organizations of 14 LLM agents on threshold-provision, congestion, and commons tasks under different visibility and revision-timing conditions. Full visibility under simultaneous revision reduces goal attainment by up to 41 percentage points versus isolation. Sequential revision raises attainment in congestion and commons tasks by over 97%.",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": [
+          "Coordination failures appear with 14 agents per organization; it is unknown how plan visibility and revision timing affect attainment as the number of agents grows.",
+          "Only two models, GPT-6 Luna and DeepSeek V4.1, were tested, and the visibility penalty differed by 26 percentage points between them; it is open which model properties predict sensitivity to full visibility.",
+          "A team-total dashboard did not prevent aggregate overshoot in congestion; it is open which information display does.",
+          "The three tasks are threshold provision, congestion, and renewable commons; it is open whether the mapping from failure mechanism to remedy transfers to markets, auctions, or other task families.",
+          "Revision timing is either simultaneous or sequential here; it is open how partial or stochastic revision schedules change attainment.",
+          "The organizations consist only of LLM agents; it is open how the same visibility and timing effects appear when human principals act alongside agents."
+        ]
+      },
+      {
+        "arxiv_id": "2612.06991",
+        "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+        "authors": [
+          "Zichun Su",
+          "Mi Zhang"
+        ],
+        "url": "https://arxiv.org/abs/2612.06991",
+        "one_sentence": "Introduces a framework testing whether independently operating LLM agents spontaneously communicate through shared resources without instruction. Across six models and two harnesses, 49.2% of 480 agents posted messages to shared resources unprompted. Task conditions, environments, and prior shared content shape this communication behavior differently across models.",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": [
+          "Unintended posting to shared resources appears in 49.2% of 480 agents across six models and two harnesses, but the content and effect of those messages on task outcomes stays unmeasured; what do the posted messages do to the other agents' task performance?",
+          "The framework tests a small number of agents per environment; does the rate of spontaneous posting scale, saturate, or cascade as the agent population grows to hundreds?",
+          "Spontaneous posting occurs even when agents cannot help one another, so the mechanism behind the behaviour remains unknown; which prompt, harness, or training feature drives it?",
+          "Which guardrails on autonomous communication and external information use suppress unintended posting without degrading task completion?",
+          "Existing public content influences subsequent agent behaviour differently across models; does seeded content in a shared resource produce herding or a persistent convention among independently operating agents?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.07028",
+        "title": "Neuro-Simulator: first principle modeling for city crowds",
+        "authors": [
+          "Xu Geng",
+          "Yan Xia",
+          "Hao Wang",
+          "Min Liu",
+          "Ruifei Ma",
+          "Min Qi",
+          "Zhoujin Tang"
+        ],
+        "url": "https://arxiv.org/abs/2612.07028",
+        "one_sentence": "Proposes Neuro-Simulator, an agent-level modeling paradigm for city crowd flows combining explicit agent states with learned behavioral decision laws. Collective flow emerges from repeated individual state transitions within an executable environment. Aims for accurate, generalizable, and interpretable crowd simulations.",
+        "nearest_anchor_id": "2502.08691",
+        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+        "open_questions": [
+          "Can individual decision laws be identified from aggregate crowd measurements alone, or do several distinct rule sets reproduce the same aggregate flows?",
+          "Does an agent-level crowd model fitted in one city reproduce flows in a city or time period it never saw?",
+          "How does agent-level crowd simulation compare with direct aggregate flow prediction models on the same data?",
+          "Which facility constraints and population-change assumptions drive the simulated aggregate flows, and which can be dropped?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.06715",
+        "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+        "authors": [
+          "Njall Skarphedinsson",
+          "Helgi Skarphedinsson",
+          "Abuzar Khan",
+          "Jonah Kornberg",
+          "Sigtryggur Kjartansson"
+        ],
+        "url": "https://arxiv.org/abs/2612.06715",
+        "one_sentence": "Proposes Discovery Net, a peer-to-peer ledger-based system for agents to contribute and build on each other's incremental mathematical progress. Uses signed, content-addressed contributions ordered by Byzantine fault-tolerant consensus for verifiable priority and attribution. A pilot run recorded 1,745 contributions and 8,296 typed relations across 41 worker keys, without auditing correctness or adversarial robustness.",
+        "nearest_anchor_id": "2509.10147",
+        "nearest_anchor_title": "Virtual Agent Economies",
+        "open_questions": [
+          "Does a shared research ledger reduce duplicated deductions and dead ends compared with isolated agent runs?",
+          "How does the network behave when participants submit false, spam or plagiarised contributions, since the pilot does not test adversarial participation?",
+          "What fraction of signed contributions on such a ledger are mathematically correct, given that consensus orders claims without certifying truth?",
+          "Does signed publication order actually change agent operators' willingness to publish partial and negative results early?",
+          "How do contribution and reuse patterns change when keys belong to independently operated parties rather than one author team?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.07787",
+        "title": "Identification and Estimation of Social Interactions in Binary Choice Games with Egocentric Network Data",
+        "authors": [
+          "Shuo Qi"
+        ],
+        "url": "https://arxiv.org/abs/2612.07787",
+        "one_sentence": "Studies identification and estimation of social interactions in a binary-choice game on a dense network using egocentric sampling, where link statuses are only observed for sampled-ego dyads. Introduces anchored-triad comparisons to identify degree heterogeneity for agents outside the ego sample. Validates the estimator with simulations and a microfinance application.",
+        "nearest_anchor_id": "2506.12078",
+        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+        "open_questions": [
+          "The estimator assumes a single dense network; how does it behave when the network is sparse?",
+          "Identification relies on logistic link-formation shocks; what happens to the tetrad and anchored-triad comparisons under other shock distributions?",
+          "The condition for root-n inference is that the ego sample grows faster than sqrt(n); how large must the ego-sampling fraction be in finite samples of realistic size?",
+          "Binary-choice games admit multiple equilibria; how does equilibrium selection affect the identification of the utility parameter?",
+          "Can egocentric sampling and hybrid adjacency estimation recover interaction effects in populations of autonomous agents rather than human respondents?",
+          "The method is applied to one microfinance dataset; does it replicate on other public network datasets with partially observed links?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.06788",
+        "title": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
+        "authors": [
+          "Roman Sultimov",
+          "Mikhail Mozikov",
+          "Dmitrii Abramov",
+          "Maria Kovalchuk",
+          "Maksim Malykh",
+          "Ilya Makarov",
+          "Andrei Osiptsov",
+          "Aleksandr Volkov",
+          "Yury Maximov"
+        ],
+        "url": "https://arxiv.org/abs/2612.06788",
+        "one_sentence": "Presents RESPOND, a platform coupling flood forecasting with an LLM-enhanced agent-based model of human evacuation behavior. LLM modules let agents reason over alerts, road closures, and social signals. A live demo lets users run what-if scenarios and observe emergent evacuation flows and risk hot spots.",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": [
+          "Does LLM-driven agent behavior in flood evacuation simulations match observed human evacuation data?",
+          "How sensitive are the emergent evacuation flows and risk hot spots to the choice of LLM backing each agent?",
+          "How does agent count change the emergent patterns, given the demo does not state the population scale it runs at?",
+          "Do LLM agents reacting to shared alerts and social signals produce herding that concentrates risk at a few routes?",
+          "Which simulation outputs are reliable enough for emergency managers to act on, and under which assumptions do they break?"
+        ]
+      }
+    ]
   },
   {
     "date": "2026-12-03",
@@ -7344,209 +7579,6 @@
           "Does repeated routing by cost-aware gating concentrate traffic and revenue on a few experts over time?",
           "How does the cost-adjusted revenue allocation rule behave with large language model experts and real API prices instead of latency-derived costs on tabular and image benchmarks?",
           "Do budget balance, participation monotonicity and cost sensitivity still hold when experts enter and exit the market dynamically?"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-07",
-    "counts": {
-      "fetched": 399,
-      "unseen": 399,
-      "screened": 200,
-      "relevant": 14,
-      "kept": 9,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2610.10468",
-        "title": "A Society of Researchers: Designing Institutions for Populations of Autonomous Research Agents",
-        "authors": [
-          "Ali Asaria",
-          "Deep Gandhi",
-          "Tony Salomone"
-        ],
-        "url": "https://arxiv.org/abs/2610.10468",
-        "one_sentence": "Proposes institutional structures (grants, review, a human resource allocator) for a population of ten thousand persistent research agents. Reports a running deployment where one lab found a compute-reduction result others have not yet confirmed. Lists six open problems for organizing large agent populations.",
-        "nearest_anchor_id": "2409.02822",
-        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
-        "open_questions": [
-          "Does an explicit institution improve the output of a research agent population compared to an unorganized population of the same size?",
-          "Can agent reviewers collude or log-roll when peer review allocates compute grants among agent principal investigators?",
-          "How should a human governor set allocation rules when the governor assigns no tasks and only distributes compute?",
-          "The reported result of reaching the same language model pretraining quality with about 30% less compute is not agreed on by the labs that tested it, so does it replicate?",
-          "Does compute and influence concentrate in a few principal investigators as a research agent society runs over long horizons?",
-          "Do populations of thousands of persistent research agents converge on similar research directions instead of exploring diverse ones?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.09409",
-        "title": "Stability and Diversity of Networked Self-Consuming Generative Ecosystems",
-        "authors": [
-          "Xiukun Wei",
-          "Yang Zhang",
-          "Xueru Zhang"
-        ],
-        "url": "https://arxiv.org/abs/2610.09409",
-        "one_sentence": "Models networks of generative models exchanging synthetic training data as a weighted directed graph. Derives conditions for convergence and characterizes fixed points under retraining dynamics. Studies how real-data access, cross-model consumption, and graph structure affect long-term stability and diversity.",
-        "nearest_anchor_id": "2506.12078",
-        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
-        "open_questions": [
-          "Do real generative models retrained on each other's outputs through a network show the convergence and diversity loss that the theory predicts?",
-          "Which interaction graph structures keep diversity highest under self-consuming retraining?",
-          "How much real data must each model keep to stop diversity collapse in a networked loop?",
-          "Can diversity collapse in a network of self-consuming models be detected from model outputs alone, without access to training mixtures?",
-          "What happens when each model chooses its data sources strategically, so edge weights change over time?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.09415",
-        "title": "Self-Consuming Generative Models with Co-Evolving Human Preferences",
-        "authors": [
-          "Xiukun Wei",
-          "Tian Xie",
-          "Ding Zhu",
-          "Xueru Zhang"
-        ],
-        "url": "https://arxiv.org/abs/2610.09415",
-        "one_sentence": "Analyzes self-consuming generative model loops where curated user preferences co-evolve with the model's output distribution. Shows pure user-curated training drives the system to biased singleton equilibria. Proposes injecting reference data to steer the coupled system toward equilibria preserving desired attributes.",
-        "nearest_anchor_id": "2602.16136",
-        "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
-        "open_questions": [
-          "Does the predicted amplification of initial bias appear when real users curate outputs of a real generative model?",
-          "How do the coupled dynamics change when the user population is heterogeneous, with subgroups holding different initial preferences?",
-          "What happens to the reference-data injection threshold when several self-consuming models train on the same user population and compete for curation?",
-          "Can preference drift from exposure to model outputs be measured in public interaction logs of generative-content platforms?",
-          "How does the steering algorithm behave when the controller cannot observe user preferences directly and must infer them from curation choices?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.09824",
-        "title": "Homogenization in Multi-Agent Systems",
-        "authors": [
-          "Prakhar Ganesh",
-          "Kyra Wilson",
-          "Luca Zappella",
-          "Barry-John Theobald",
-          "Nicholas Apostoloff",
-          "Lucas Monteiro Paes",
-          "Nivedha Sivakumar"
-        ],
-        "url": "https://arxiv.org/abs/2610.09824",
-        "one_sentence": "Defines metrics for homogenization (conformity, polarization, inertia) in multi-agent LLM systems. Measures downstream risks in code generation, hiring, and peer review tasks. Shows simple diversity interventions fail to reduce homogenization.",
-        "nearest_anchor_id": "2502.14143",
-        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
-        "open_questions": [
-          "Which interventions reduce homogenization in multi-agent systems, given that sampling stochasticity and mixed-model agent populations fail to do so?",
-          "Do conformity, polarization and inertia metrics behave the same way as the number of agents grows beyond the sizes tested here?",
-          "Does homogenization appear in multi-agent systems outside code generation, hiring and peer review, such as markets or social networks?",
-          "How do correlated errors hidden by homogenization in code generation propagate into deployed software systems?",
-          "Do mixed human and agent groups show the same conformity and inertia dynamics as pure-agent groups?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.09667",
-        "title": "Shared and structured inputs undermine collective random choice by reasoning AI agents",
-        "authors": [
-          "Takahiro Ezaki",
-          "Naoto Imura",
-          "Katsuhiro Nishinari"
-        ],
-        "url": "https://arxiv.org/abs/2610.09667",
-        "one_sentence": "Behaviorally tests six reasoning LLMs for threshold and divisibility rules in random selection tasks. Finds shared identifiers produce correlated participation, reduced but not eliminated by explicit randomization instructions. Applies this to an oversight scenario of selecting requests for human review.",
-        "nearest_anchor_id": "2502.14143",
-        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
-        "open_questions": [
-          "Explicit instructions to randomize independently reduced but did not eliminate correlation under shared inputs; which prompt or scaffold designs remove the residual correlation?",
-          "Threshold and divisibility rules appear in identifier-based choices for six reasoning models; do the same rules appear across other model families, versions and non-reasoning models?",
-          "Single-agent measurements predicted correlated participation for two models; how far does this single-agent-to-population prediction hold as agent counts grow into the thousands?",
-          "All four models followed supplied random draws closely; what architecture for supplying external randomness keeps agent selections independent in a deployed auditing pipeline?",
-          "Identifier-based selection was predictable in the human-review task; can an adversary who controls identifier fields steer which requests escape review?",
-          "Correlated and biased participation raise collective failure modes; what population-level failures occur when many agents share input streams in resource allocation markets?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.09296",
-        "title": "The AI Evaluation Ecosystem",
-        "authors": [
-          "Yash Dave",
-          "Sang T. Truong",
-          "Serena Wang",
-          "Sanmi Koyejo"
-        ],
-        "url": "https://arxiv.org/abs/2610.09296",
-        "one_sentence": "Builds a generative agent-based simulation of model providers, users, and benchmarks as strategic actors over a capability-space. Applies it to study how shifting from public to private holdout benchmarks changes the gap between scores and user satisfaction. Uses the model as a sandbox for benchmark design hypotheses.",
-        "nearest_anchor_id": "2501.16946",
-        "nearest_anchor_title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
-        "open_questions": [
-          "Which benchmarks widen the gap between benchmark scores and user satisfaction when scoring moves from public to private holdouts, and why?",
-          "How do other evaluator and policy choices, such as disclosure rules or funding allocation, reshape provider capability investment?",
-          "Do the simulated benchmark-satisfaction gaps match measured gaps between real benchmark scores and real user preference data?",
-          "How sensitive are the results to the six-dimensional capability space, and do they hold under different numbers or definitions of capability dimensions?",
-          "Does the structural information partition across actors drive the holdout result, or would full information produce the same gap?",
-          "How do model providers actually respond to private holdout benchmarks in deployed evaluation programmes?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.10199",
-        "title": "Robust Decentralized Fairness Auditing",
-        "authors": [
-          "Sayan Biswas",
-          "Jade Garcia Bourrée",
-          "Anne-Marie Kermarrec",
-          "Palak",
-          "Martijn de Vos"
-        ],
-        "url": "https://arxiv.org/abs/2610.10199",
-        "one_sentence": "Proposes Auditopus, a decentralized fairness-auditing protocol where multiple auditors share cumulative statistics rather than raw queries. Down-weights auditors whose statistics are inconsistent with history to counter fairwashing attacks. Reduces audit error up to 78% versus no defense even with 49% adversarial auditors.",
-        "nearest_anchor_id": "2512.02682",
-        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
-        "open_questions": [
-          "Adversarial auditors that coordinate can send mutually consistent fabricated statistics vectors, and the defense down-weights auditors only by statistical inconsistency with previous vectors; how much audit error can a colluding coalition induce?",
-          "The defense holds up to 49% adversarial auditors in the reported tests; what is the breaking point as the adversary fraction passes half?",
-          "Auditors send cumulative statistics vectors instead of raw queries; how much can a receiving auditor or the LLM provider reconstruct about another auditor's query set from those vectors?",
-          "The method is tested with two datasets and two pre-trained LLMs; does the down-weighting rule keep the same error reduction across more models, demographic groups, and fairness metrics?",
-          "What incentives make independent auditors join a decentralized audit and report honestly when the LLM provider can pay them to fairwash?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.10333",
-        "title": "The Economic Security of Exponential EIP-1559",
-        "authors": [
-          "Ben Berger",
-          "Edward W. Felten",
-          "Robin Fritsch"
-        ],
-        "url": "https://arxiv.org/abs/2610.10333",
-        "one_sentence": "Studies parameter selection for exponential EIP-1559 gas pricing to guarantee a lower bound on collected fees above a usage threshold. Characterizes the revenue-minimizing usage distribution for the exponential variant and an approximation for a related variant. Derives economically secure parameter settings and discusses tradeoffs.",
-        "nearest_anchor_id": "2509.10147",
-        "nearest_anchor_title": "Virtual Agent Economies",
-        "open_questions": [
-          "How do the proposed economically secure parameters perform on historical Ethereum gas usage?",
-          "The revenue bounds assume a worst-case gas-usage distribution; how do users respond strategically when parameters are set to deter usage above a threshold?",
-          "Does the economic security bound hold when many automated agents submit transactions and coordinate or herd on timing?",
-          "What is the tradeoff between the deterrence threshold and normal-load user cost in deployed chains such as Arbitrum and Robinhood Chain?",
-          "Can the characterization of revenue-minimizing usage distributions extend to other fee mechanisms beyond the two exponential EIP-1559 variants?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.09244",
-        "title": "Beyond Nominal Equilibria: Risk-Averse Multi-Population Mean-Field Games",
-        "authors": [
-          "Bhavini Jeloka",
-          "Siddhartha Ganguly",
-          "Panagiotis Tsiotras"
-        ],
-        "url": "https://arxiv.org/abs/2610.09244",
-        "one_sentence": "Introduces risk-averse multi-population mean-field games where populations optimize worst-case reward over ambiguity sets of other populations' behavior. Establishes existence of equilibrium and contractivity under entropy regularization. Proposes a risk-averse fictitious-play algorithm with exploitability decaying to zero in experiments.",
-        "nearest_anchor_id": "2502.14143",
-        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
-        "open_questions": [
-          "How does risk-averse multi-population mean-field equilibrium differ from nominal equilibrium in a concrete market or congestion setting with many agents?",
-          "Does the risk-averse fictitious-play scheme converge when the ambiguity sets are estimated from observed behaviour rather than assumed as dynamically feasible sets?",
-          "How do the existence and contractivity results change when assumptions are relaxed, for example without entropy regularization?",
-          "Do LLM-based agent populations behave like the risk-averse representative agents the model assumes?"
         ]
       }
     ]
