@@ -1,12 +1,192 @@
 [
   {
+    "date": "2026-12-10",
+    "counts": {
+      "fetched": 0,
+      "unseen": 0,
+      "screened": 0,
+      "relevant": 0,
+      "kept": 0,
+      "anchors": 20
+    },
+    "papers": []
+  },
+  {
+    "date": "2026-12-09",
+    "counts": {
+      "fetched": 367,
+      "unseen": 367,
+      "screened": 200,
+      "relevant": 23,
+      "kept": 10,
+      "anchors": 20
+    },
+    "papers": [
+      {
+        "arxiv_id": "2612.14658",
+        "title": "AI That Belongs to Us: Finding Common Ground in a Swiss Public Dialogue",
+        "authors": [
+          "Oscar Duys",
+          "Joseph Low",
+          "Jennifer Victoria Scurrell",
+          "Anna Sotnikova",
+          "Jürg Stuker",
+          "Oleg Lavrovsky",
+          "Zarinah Karim Agnew",
+          "Elizabeth Barry",
+          "Prashanth Ramesh Kanduri",
+          "Imanol Schlag",
+          "Andrew Konya",
+          "Joshua Z Tan"
+        ],
+        "url": "https://arxiv.org/abs/2612.14658",
+        "one_sentence": "",
+        "nearest_anchor_id": "2605.24413",
+        "nearest_anchor_title": "Habermolt: Delegating Deliberation to AI Representatives",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14735",
+        "title": "Governing AI Agent Swarms via Cost-Aware Multi-Task Peer Prediction",
+        "authors": [
+          "Leon Witt",
+          "Lucy Klinger"
+        ],
+        "url": "https://arxiv.org/abs/2612.14735",
+        "one_sentence": "",
+        "nearest_anchor_id": "2509.10147",
+        "nearest_anchor_title": "Virtual Agent Economies",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14229",
+        "title": "Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents",
+        "authors": [
+          "Yongju Tong",
+          "Jiawen Kang",
+          "Ying-Jun Angela Zhang",
+          "Jianhang Tang",
+          "Xiaohuan Li",
+          "Shaobo Li",
+          "Dong In Kim"
+        ],
+        "url": "https://arxiv.org/abs/2612.14229",
+        "one_sentence": "",
+        "nearest_anchor_id": "2509.10147",
+        "nearest_anchor_title": "Virtual Agent Economies",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14846",
+        "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+        "authors": [
+          "Zhuang Qiang Bok",
+          "Zhongtian Sun"
+        ],
+        "url": "https://arxiv.org/abs/2612.14846",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15369",
+        "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+        "authors": [
+          "Di Zhu",
+          "Zihan Chen",
+          "Lei Nico Zheng"
+        ],
+        "url": "https://arxiv.org/abs/2612.15369",
+        "one_sentence": "",
+        "nearest_anchor_id": "2409.02822",
+        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14701",
+        "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+        "authors": [
+          "Yuanchun Zhou",
+          "Hengshu Zhu",
+          "Hao Wang",
+          "Qingqing Long"
+        ],
+        "url": "https://arxiv.org/abs/2612.14701",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15159",
+        "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+        "authors": [
+          "Shengchang Li",
+          "Hao Dai",
+          "Peilan Xu"
+        ],
+        "url": "https://arxiv.org/abs/2612.15159",
+        "one_sentence": "",
+        "nearest_anchor_id": "2510.22422",
+        "nearest_anchor_title": "Group size effects and collective misalignment in LLM multi-agent systems",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15488",
+        "title": "On the science of autonomous research and discovery I",
+        "authors": [
+          "Tianze Jiang",
+          "Dayal Singh Kalra",
+          "Dhruva Karkada",
+          "Ethan Lake",
+          "Noam Levi",
+          "Boris Shigida",
+          "Sanae Lotfi",
+          "Andrey Gromov"
+        ],
+        "url": "https://arxiv.org/abs/2612.15488",
+        "one_sentence": "",
+        "nearest_anchor_id": "2509.10147",
+        "nearest_anchor_title": "Virtual Agent Economies",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15113",
+        "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+        "authors": [
+          "Yuhang Wang",
+          "Zhenxing Niu",
+          "Haichang Gao"
+        ],
+        "url": "https://arxiv.org/abs/2612.15113",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15411",
+        "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+        "authors": [
+          "Sourish Dey"
+        ],
+        "url": "https://arxiv.org/abs/2612.15411",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "counts": {
-      "fetched": 359,
-      "unseen": 359,
-      "screened": 200,
-      "relevant": 12,
-      "kept": 4,
+      "fetched": 423,
+      "unseen": 419,
+      "screened": 234,
+      "relevant": 13,
+      "kept": 11,
       "anchors": 20
     },
     "papers": [
@@ -67,6 +247,116 @@
         "one_sentence": "Models a seller choosing information precision and buyer coverage when later buyers observe earlier buyers' actions.Proves the optimal mechanism with commitment sells full information at a price depending on public actions, serving fewer buyers rather than adding noise, and shows revenue equivalence without commitment.",
         "nearest_anchor_id": "2411.11581",
         "nearest_anchor_title": "OASIS: Open Agent Social Interaction Simulations with One Million Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12732",
+        "title": "ASGM: Agent System Gödel Machine",
+        "authors": [
+          "Minxi Yan",
+          "Changzhi Liu",
+          "Yilun Liu",
+          "Mengyue Wang",
+          "Zefeng Wang",
+          "Sikuan Yan",
+          "Xiaowen Ma",
+          "Zixuan Cao",
+          "Yunpu Ma"
+        ],
+        "url": "https://arxiv.org/abs/2612.12732",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12681",
+        "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+        "authors": [
+          "Baicheng Chen",
+          "Anirudh Satheesh",
+          "Lingzhi Yuan",
+          "Drew Gjerstad",
+          "Andrew Mendez",
+          "Ami Britti Antoni Gnanaraj",
+          "Mingyu Kang",
+          "Benjamin Leinwand",
+          "Andrew Adams Schoen",
+          "Furong Huang"
+        ],
+        "url": "https://arxiv.org/abs/2612.12681",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12320",
+        "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+        "authors": [
+          "Samuele Marro",
+          "Vittorio Rivabella",
+          "Marcello Politi",
+          "Samir Salman",
+          "Davide Crapis",
+          "Federico Bianchi",
+          "Philip Torr"
+        ],
+        "url": "https://arxiv.org/abs/2612.12320",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14106",
+        "title": "Structural Macroeconomics with AI Agents",
+        "authors": [
+          "Antonio Coppola",
+          "Andreas Schaab"
+        ],
+        "url": "https://arxiv.org/abs/2612.14106",
+        "one_sentence": "",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12278",
+        "title": "Witnessing Discrepant Multi-Agent Behavior in Wargaming Simulations",
+        "authors": [
+          "Anastasia S. Georgiou",
+          "Zachary J. Grey",
+          "Dimitris G. Giovanis"
+        ],
+        "url": "https://arxiv.org/abs/2612.12278",
+        "one_sentence": "",
+        "nearest_anchor_id": "2506.12078",
+        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.13278",
+        "title": "Availability-Adaptive Scheduling for Collaborative Edge Domain Adaptation under Intermittent Participation",
+        "authors": [
+          "Stefan Behfar"
+        ],
+        "url": "https://arxiv.org/abs/2612.13278",
+        "one_sentence": "",
+        "nearest_anchor_id": "2602.16136",
+        "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.13560",
+        "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
+        "authors": [
+          "Julia M. Schmidt"
+        ],
+        "url": "https://arxiv.org/abs/2612.13560",
+        "one_sentence": "",
+        "nearest_anchor_id": "2501.16946",
+        "nearest_anchor_title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
         "open_questions": []
       }
     ]
@@ -7453,233 +7743,6 @@
           "Proving a matching lower bound for the high-probability O(n^2 log n) stabilization bound of productive EdgeVOG remains open.",
           "The model assumes an agent adopts an opinion only if the two opinions are adjacent in the opinion graph. Do populations of LLM agents update opinions in a way consistent with such a bounded-confidence rule?",
           "Which opinion graph structures make a chosen opinion most likely to survive, and can an external party pick initial supports to steer the surviving independent set?"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-11",
-    "counts": {
-      "fetched": 218,
-      "unseen": 218,
-      "screened": 200,
-      "relevant": 7,
-      "kept": 2,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2610.15256",
-        "title": "Do Rollups Self-Organize? Multi-Agent Reinforcement Learning in the EIP-4844 Blob Fee Market",
-        "authors": [
-          "Alessio Brini"
-        ],
-        "url": "https://arxiv.org/abs/2610.15256",
-        "one_sentence": "Builds a calibrated multi-agent RL environment for Ethereum's EIP-4844 blob fee market with heterogeneous rollups and an endogenous base fee. Finds independent learners settle near the three-blob target without coordination across a fiftyfold demand range. Shows posting frequency scales with rollup size and that a costless layer-1 outside option lowers fees while keeping aggregate supply at target.",
-        "nearest_anchor_id": "2509.10147",
-        "nearest_anchor_title": "Virtual Agent Economies",
-        "open_questions": [
-          "Independent learners settle near the three-blob target without coordination, but the paper does not test learners that can communicate or share policies; does explicit coordination between rollups move supply or fees away from the target?",
-          "Supply rises above the three-blob target above 200x demand; what change to the multiplicative fee update rule holds supply at the target over the full fiftyfold range?",
-          "Simulated posting frequency increases with rollup size; does on-chain post-Dencun blob data show the same size threshold for real rollups?",
-          "The environment calibrates heterogeneous rollups to post-Dencun data; how do the equilibrium blob count and fee change when the rollup population shifts in number or size distribution?",
-          "A costless layer-1 calldata outside option lowers the fee by about an order of magnitude; what happens when the outside option carries a realistic, time-varying cost?",
-          "Independent learners have no convergence guarantee in this environment; under what conditions on the fee update rule does convergence to the target hold?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.15871",
-        "title": "Entropy-Regularized Mean-Field Games with Average-Reward Criterion: Span-Seminorm Contractions and Model-Free Learning",
-        "authors": [
-          "Gunes Akbas",
-          "Naci Saldi",
-          "Berkay Anahtarci",
-          "Can Deha Kariksiz"
-        ],
-        "url": "https://arxiv.org/abs/2610.15871",
-        "one_sentence": "Studies entropy-regularized mean-field games with average-reward criterion under finite state/action spaces, proving span-seminorm contraction properties. Establishes conditions for equilibrium existence and uniqueness, with geometric convergence of a fixed-point iteration. Derives a model-free learning algorithm with finite-sample bounds, illustrated on a congestion-aware routing game.",
-        "nearest_anchor_id": "2506.12078",
-        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
-        "open_questions": [
-          "Does the equilibrium remain unique when the kernel Lipschitz constant exceeds the minorization mass or the temperature falls below the stated threshold?",
-          "How does entropy regularization at the stated temperature threshold change equilibrium congestion compared to the unregularized game?",
-          "Can the span-seminorm contraction and the finite-sample bound extend to continuous or large state and action spaces?",
-          "Do the convergence rates hold for multiple interacting populations rather than one homogeneous population?",
-          "How many simulator samples does model-free soft Q-learning need in practice to reach the equilibrium population distribution in the routing game?"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-10",
-    "counts": {
-      "fetched": 262,
-      "unseen": 262,
-      "screened": 200,
-      "relevant": 21,
-      "kept": 8,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2610.14850",
-        "title": "Displacement Is Endogenous: AI Workers in a Search-and-Matching Labor Market",
-        "authors": [
-          "Ibrahim Denis Fofanah"
-        ],
-        "url": "https://arxiv.org/abs/2610.14850",
-        "one_sentence": "Builds a search-and-matching labor market model where AI systems enter as workers alongside humans, applying for jobs, getting hired, and getting dismissed under product demand and search frictions. Across 30 seeded runs per configuration, AI entry at 70% of human wage raises unemployment by 4.1 percentage points and reduces human employment by 12.2 workers. Shows demand elasticity determines whether displacement occurs through layoffs or reduced hiring, with the largest unemployment effect at wage parity.",
-        "nearest_anchor_id": "2509.01063",
-        "nearest_anchor_title": "An Economy of AI Agents",
-        "open_questions": [
-          "Firms in the model face a downward-sloping product demand with a fixed elasticity, and demand elasticity decides how many workers AI displaces; which empirical elasticities across real sectors give which displacement levels?",
-          "Screening changes who gets hired but leaves the displacement total unchanged; does that hold when screening accuracy differs between AI and human applicants?",
-          "AI enters at an exogenous wage ratio of 70% of the human wage; what happens when the AI price falls over time as a function of adoption?",
-          "Workers in the model do not retrain or change occupation; how do displacement totals change when humans can switch task types after dismissal?",
-          "The model reports simulated unemployment effects; do the predicted layoff and hiring margins match observed labour market data in occupations with high AI adoption?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.14738",
-        "title": "sGLP: Specifying Stochastic Agents that Simulate People",
-        "authors": [
-          "Ehud Shapiro"
-        ],
-        "url": "https://arxiv.org/abs/2610.14738",
-        "one_sentence": "Presents sGLP, a stochastic extension of a grassroots logic programming language that replaces real people with stochastic agents for large-scale simulation of grassroots platforms. Demonstrates it on social-graph formation with four behavioral profiles and on currency circulation with four spending/saving profiles. Proves that sGLP-driven runs remain valid vGLP program runs and implements the simulator using Gillespie's method.",
-        "nearest_anchor_id": "2506.12078",
-        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
-        "open_questions": [
-          "Do stochastic profiles drawn from four hand-specified types reproduce the behaviour of real people on a grassroots platform?",
-          "How does the mix of spender, saver, cautious and generous profiles change the distribution of currency holdings as population size grows?",
-          "Which aggregate failure modes, such as concentration of currency or fragmentation of the social graph, appear in grassroots currencies under adversarial or free-riding profiles not included in the four tested types?",
-          "Can the social graph that forms under homophile and indifferent profiles be compared against the degree and clustering statistics of public social network datasets?",
-          "Does replacing stochastic agents with language model agents change the social graph and currency circulation that a grassroots platform produces?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.14570",
-        "title": "PsyMemBehav: Psychology-Informed and Memory-Grounded Two-Level Identity-to-Action Reasoning for Social-Media Behavior Simulation",
-        "authors": [
-          "Wenji Zhang",
-          "Xilong Cheng",
-          "Yunxiao Qin",
-          "Mai Tu",
-          "Tongye Zhu",
-          "Yuhao Zhou",
-          "JingBo Ji",
-          "Yuting Tan",
-          "Duoyin Li",
-          "Hongjiang Xiao",
-          "Yuan Zhang"
-        ],
-        "url": "https://arxiv.org/abs/2610.14570",
-        "one_sentence": "Introduces PsyMemBehav, which combines psychology-informed user profiles and retrieved memories to simulate platform behavior (comment, like, repost) via two-level identity-to-action reasoning. Builds a benchmark from 5.57M observed behaviors of 5,862 real users across Reddit, Bluesky, and Twitter. Reports top individual-level metrics and lowest group-level error among compared simulated systems, conditional on recorded engagement only.",
-        "nearest_anchor_id": "2605.13860",
-        "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
-        "open_questions": [
-          "The benchmark records only engagements, so it leaves open how a simulated user decides to take no action on a thread.",
-          "Does individual-level behavioral fidelity produce correct aggregate dynamics when thousands of simulated users interact with each other rather than continuing observed threads?",
-          "Does the two-level identity-to-action method hold on platforms and languages outside Reddit, Bluesky, and Twitter?",
-          "Which of the 41 user descriptors and the top-5 retrieved memories actually drive the reported gains?",
-          "Do group-level MAE and MSE on recorded engagement predict accuracy for population-level quantities such as cascade size and topic spread?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.14948",
-        "title": "Exact Phase-Type Point Processes for Certified Measurement and Prediction of Event Streams",
-        "authors": [
-          "Sayak Dutta"
-        ],
-        "url": "https://arxiv.org/abs/2610.14948",
-        "one_sentence": "Develops a phase-type Hawkes process giving exact concave-likelihood estimation with a duality-gap certificate for measuring how markets absorb news shocks, plus EPT-X, a related neural point process for prediction. Applied to six markets around 670 macroeconomic releases, finds direct price reaction absorbed in about a second while self-generated echoes stretch half the response to 16-137 seconds. EPT-X achieves best or tied-best test likelihood on five order-book datasets and two other event-stream benchmarks.",
-        "nearest_anchor_id": "2503.13395",
-        "nearest_anchor_title": "Causal Emergence 2.0: Quantifying emergent complexity",
-        "open_questions": [
-          "The multiscale phase-type Hawkes model measures echo durations of 16-137 s around macroeconomic releases in six markets; it is unknown whether the same echo structure holds in markets dominated by algorithmic or AI agents, such as crypto venues that trade continuously.",
-          "The paper reports that the EasyTPP implementation of IntensityFree clamps short inter-event times before scoring and that EasyTPP Amazon gaps are uniform on two fixed intervals; the extent to which published point-process benchmark results depend on such data and scoring artefacts is untested.",
-          "Stability of the shock response holds if and only if the spectral radius of the branching matrix is below one; how close live markets sit to that boundary over time, and whether the spectral radius can serve as a monitoring signal for systemic instability, is not reported.",
-          "EPT-X attains the best test likelihood on five LOBSTER order-book streams, Retweet and Taobao; whether better likelihood translates into better detection of aggregate failure modes such as herding or cascades is not evaluated.",
-          "The measurement model gives a duality-gap certificate for the global maximum of a concave log-likelihood; it is unclear whether a comparable certificate exists once the history-dependent mixture-of-Erlang channel of EPT-X makes the objective non-concave."
-        ]
-      },
-      {
-        "arxiv_id": "2610.14646",
-        "title": "Beyond Independent Values: Optimal Auctions with Correlated Valuations for LLM-Native Advertising",
-        "authors": [
-          "Shiman Sheng",
-          "Mingyu Guo"
-        ],
-        "url": "https://arxiv.org/abs/2610.14646",
-        "one_sentence": "Introduces AffMyerson, an auction for LLM-native advertising that models correlated advertiser values given conversation context via a multivariate normal with a sign-constrained precision matrix. Proves the mechanism is truthful and individually rational for any prior in this family, with closed-form virtual values computable in quadratic time without matrix inversion. With LLM-agent bidders, reports 6.2% more revenue than second-price auction with tuned reserve and 9.2% more than Myerson's independent-value auction.",
-        "nearest_anchor_id": "2509.10147",
-        "nearest_anchor_title": "Virtual Agent Economies",
-        "open_questions": [
-          "Correlated-value auctions for LLM advertising raise revenue by 6.2% over a tuned second-price auction in experiments with LLM-agent bidders, but the effect on user welfare and answer quality in the conversation is untested. How does the auction change what the assistant tells the user?",
-          "The model assumes advertiser values given the conversation follow a multivariate normal or log-normal prior. How do the revenue and truthfulness results hold when the true value distribution is misspecified or multi-modal?",
-          "LLM-agent bidders told to judge the conversation bid together, and agents told to calculate do not. What prompting, model choice or fine-tuning makes a population of bidding agents converge on correlated bids?",
-          "Correlated bidding across agents that read the same conversation is a form of common-signal herding. Can advertiser agents use this shared signal to collude tacitly and suppress bids, and does the auction's conditioning on the prior make collusion easier or harder?",
-          "The gain falls from 6.2% to 4.5% on real keyword search queries where willingness to pay is hard to read. Which features of a query determine how much conditioning on correlation is worth?",
-          "The auction is evaluated with LLM-agent bidders and on real keyword queries, not with human advertisers setting budgets. How do human advertisers respond to a pricing rule that conditions on competitors' correlated values?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.15015",
-        "title": "Algorithmic Fairness Over Time: Advances & Prospects",
-        "authors": [
-          "Miriam Rateike"
-        ],
-        "url": "https://arxiv.org/abs/2610.15015",
-        "one_sentence": "Presents a taxonomy distinguishing static and temporal notions of algorithmic fairness under feedback loops where decisions affect future observed data. Identifies implicit temporal assumptions in existing fairness research and lists open questions for measuring and ensuring fairness over time.",
-        "nearest_anchor_id": "2502.14143",
-        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
-        "open_questions": [
-          "Which temporal fairness notions hold up when the implicit assumptions behind them, such as a fixed population or stable decision horizon, are relaxed?",
-          "How do fairness metrics measured at one time step diverge from fairness measured over a full deployment trajectory under feedback loops?",
-          "What interventions keep an algorithmic decision model fair over time as its own decisions reshape the observed data distribution?",
-          "Do the identified temporal fairness effects appear in real deployed decision systems acting on real populations?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.14473",
-        "title": "Diffusion-Based Auctions for Multi-Winner Banner Ads",
-        "authors": [
-          "Lilian Sun",
-          "Henry Huang",
-          "Fucheng Warren Zhu",
-          "Giannis Daras",
-          "Constantinos Daskalakis"
-        ],
-        "url": "https://arxiv.org/abs/2610.14473",
-        "one_sentence": "Proposes a banner-ad auction mechanism using diffusion models that lets multiple bidders co-win a single ad slot, blending their desired images based on bid strength. Combines bidder values and textual descriptions into a score driving the diffusion reverse process, then selects the welfare-maximizing sampled image. Experiments measure efficiency gains over single-winner allocation, monotonicity, and approximate incentive compatibility with Myerson- and Clarke-based payments.",
-        "nearest_anchor_id": "2509.10147",
-        "nearest_anchor_title": "Virtual Agent Economies",
-        "open_questions": [
-          "The mechanism is only approximately incentive compatible when combined with Myerson- or Clarke-based payments. How much can a bidder gain by misreporting its value or its textual description?",
-          "Gains in efficiency, monotonicity and approximate incentive compatibility grow with the number of Monte Carlo samples. What is the cost curve of sampling against auction latency and how does it limit deployment?",
-          "The evaluation covers bids and textual descriptions, but not how users respond to co-won banner images. Do blended ads change click-through or brand attribution relative to single-winner ads?",
-          "Multiple bidders co-win one image, so their declared descriptions interact. Can groups of bidders coordinate descriptions to push the chosen image toward a shared outcome and lower their payments?",
-          "Experiments report results for a set of bidders, but the abstract does not state how the mechanism scales. How do welfare and image quality change as the number of bidders per opportunity grows?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.14449",
-        "title": "Jevolution: A Framework for Studying Communication and Collective Dynamics in AI Agents",
-        "authors": [
-          "Xirui Huang",
-          "Nikhil Hooda",
-          "Utkarsh Gupta"
-        ],
-        "url": "https://arxiv.org/abs/2610.14449",
-        "one_sentence": "Presents Jevolution, an instrumented spatial predator-prey simulation framework separating world dynamics, scheduling, controller adapters, and experiment records using the ODD protocol. A communication case study across six habitat-seed pairs measures a small, statistically inconclusive effect of signaling on rabbit population abundance. Frames itself as an inspectable experimental system rather than a claim about emergent language or ecological realism.",
-        "nearest_anchor_id": "2506.12078",
-        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
-        "open_questions": [
-          "Does a predefined signal system raise or lower rabbit abundance in a spatial predator-prey simulation?",
-          "How many habitat-seed pairs are needed before the signals-on minus signals-off difference separates from zero?",
-          "Do agent-to-agent signals in the framework acquire content, rather than staying fixed predefined tokens?",
-          "How do collective dynamics change when the controller runs thousands of agents instead of the two species of the case study?",
-          "Do results from the framework match any observed ecological population dynamics?"
         ]
       }
     ]
