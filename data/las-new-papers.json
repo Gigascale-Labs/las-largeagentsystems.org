@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "counts": {
       "fetched": 0,
       "unseen": 0,
@@ -12,13 +12,181 @@
     "papers": []
   },
   {
+    "date": "2026-12-10",
+    "counts": {
+      "fetched": 370,
+      "unseen": 370,
+      "screened": 200,
+      "relevant": 18,
+      "kept": 10,
+      "anchors": 20
+    },
+    "papers": [
+      {
+        "arxiv_id": "2612.16981",
+        "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+        "authors": [
+          "Logan Cross",
+          "Stephanie C. Y. Chan",
+          "Davide Paglieri",
+          "Brian Eoff",
+          "Krishna Somandepalli",
+          "Adam Bales",
+          "Matija Franklin",
+          "William A Cunningham",
+          "Sasha Vezhnevets",
+          "Joel Z. Leibo"
+        ],
+        "url": "https://arxiv.org/abs/2612.16981",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.08691",
+        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16747",
+        "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+        "authors": [
+          "Wenyao Sun",
+          "Kai Qiao",
+          "Zhengyan Wang",
+          "Yongmao Zhang",
+          "Dekui Ma",
+          "Jian Chen",
+          "Bin Yan"
+        ],
+        "url": "https://arxiv.org/abs/2612.16747",
+        "one_sentence": "",
+        "nearest_anchor_id": "2411.11581",
+        "nearest_anchor_title": "OASIS: Open Agent Social Interaction Simulations with One Million Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16546",
+        "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+        "authors": [
+          "Tooba Aamir",
+          "Mohan Baruwal Chhetri",
+          "Marthie Grobler",
+          "Shahroz Tariq",
+          "Chandra Thapa"
+        ],
+        "url": "https://arxiv.org/abs/2612.16546",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16953",
+        "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+        "authors": [
+          "Vishesh Narayan",
+          "Faizan Wajid",
+          "Ashok Agrawala"
+        ],
+        "url": "https://arxiv.org/abs/2612.16953",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.17087",
+        "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+        "authors": [
+          "Karuna Grewal",
+          "P. Brighten Godfrey",
+          "Justin Hsu",
+          "Umang Mathur"
+        ],
+        "url": "https://arxiv.org/abs/2612.17087",
+        "one_sentence": "",
+        "nearest_anchor_id": "2603.23471",
+        "nearest_anchor_title": "Regulating AI Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16805",
+        "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+        "authors": [
+          "Scott Cunningham",
+          "Jane Barker",
+          "William Hitchcock",
+          "Bharat Venkat",
+          "Lief Esbenshade"
+        ],
+        "url": "https://arxiv.org/abs/2612.16805",
+        "one_sentence": "",
+        "nearest_anchor_id": "2509.01063",
+        "nearest_anchor_title": "An Economy of AI Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.17048",
+        "title": "Social influence and collective wisdom in sequential estimation",
+        "authors": [
+          "Marina Kontalexi",
+          "Alexandros Gelastopoulos",
+          "Pantelis P. Analytis"
+        ],
+        "url": "https://arxiv.org/abs/2612.17048",
+        "one_sentence": "",
+        "nearest_anchor_id": "2409.02822",
+        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16519",
+        "title": "Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity",
+        "authors": [
+          "Jiuqi Wang",
+          "Tianwei Ni",
+          "Hao Sun",
+          "Jonathan Cook",
+          "Edward Grefenstette",
+          "Martin Klissarov"
+        ],
+        "url": "https://arxiv.org/abs/2612.16519",
+        "one_sentence": "",
+        "nearest_anchor_id": "2510.22422",
+        "nearest_anchor_title": "Group size effects and collective misalignment in LLM multi-agent systems",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16195",
+        "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
+        "authors": [
+          "Aurelien Pelissier"
+        ],
+        "url": "https://arxiv.org/abs/2612.16195",
+        "one_sentence": "",
+        "nearest_anchor_id": "2503.13395",
+        "nearest_anchor_title": "Causal Emergence 2.0: Quantifying emergent complexity",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16607",
+        "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+        "authors": [
+          "Feng Wei"
+        ],
+        "url": "https://arxiv.org/abs/2612.16607",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "counts": {
-      "fetched": 367,
-      "unseen": 367,
-      "screened": 200,
-      "relevant": 23,
-      "kept": 10,
+      "fetched": 435,
+      "unseen": 425,
+      "screened": 230,
+      "relevant": 27,
+      "kept": 18,
       "anchors": 20
     },
     "papers": [
@@ -176,17 +344,132 @@
         "nearest_anchor_id": "2512.02682",
         "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
         "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15861",
+        "title": "Personal Agent Market with Verification",
+        "authors": [
+          "Tong Zhang",
+          "Yijing Peng",
+          "Yun Peng",
+          "Tao Xie"
+        ],
+        "url": "https://arxiv.org/abs/2612.15861",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15701",
+        "title": "Robust US climate migration projections from a multi-disciplinary model comparison",
+        "authors": [
+          "Tom Bearpark",
+          "Jordan Rosenthal-Kay",
+          "Nic Choquette-Levy",
+          "Tingyin Xia",
+          "Michael Oppenheimer"
+        ],
+        "url": "https://arxiv.org/abs/2612.15701",
+        "one_sentence": "",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15389",
+        "title": "Learning to Compete: Intellectual Property and Generative AI",
+        "authors": [
+          "Peter Achim"
+        ],
+        "url": "https://arxiv.org/abs/2612.15389",
+        "one_sentence": "",
+        "nearest_anchor_id": "2501.16946",
+        "nearest_anchor_title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15899",
+        "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+        "authors": [
+          "Janelle Knox-Hayes"
+        ],
+        "url": "https://arxiv.org/abs/2612.15899",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15892",
+        "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+        "authors": [
+          "Rischan Mafrur",
+          "Muhammad Syafrudin",
+          "Ganjar Alfian"
+        ],
+        "url": "https://arxiv.org/abs/2612.15892",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15329",
+        "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+        "authors": [
+          "Martin Bichler",
+          "Philip Hierhager",
+          "Kassian Köck",
+          "Fabian Pieroth"
+        ],
+        "url": "https://arxiv.org/abs/2612.15329",
+        "one_sentence": "",
+        "nearest_anchor_id": "2510.22422",
+        "nearest_anchor_title": "Group size effects and collective misalignment in LLM multi-agent systems",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14653",
+        "title": "CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation",
+        "authors": [
+          "Tengfeng Lin",
+          "Chuanbo Hua",
+          "Lurong Xu",
+          "Seunghee Park",
+          "Majid Sarvi",
+          "Inhi Kim"
+        ],
+        "url": "https://arxiv.org/abs/2612.14653",
+        "one_sentence": "",
+        "nearest_anchor_id": "2506.12078",
+        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15301",
+        "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+        "authors": [
+          "Haolang Zhao",
+          "Yunbo Long",
+          "Alexandra Brintrup"
+        ],
+        "url": "https://arxiv.org/abs/2612.15301",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": []
       }
     ]
   },
   {
     "date": "2026-12-08",
     "counts": {
-      "fetched": 423,
+      "fetched": 427,
       "unseen": 419,
-      "screened": 234,
+      "screened": 235,
       "relevant": 13,
-      "kept": 11,
+      "kept": 13,
       "anchors": 20
     },
     "papers": [
@@ -357,6 +640,31 @@
         "one_sentence": "",
         "nearest_anchor_id": "2501.16946",
         "nearest_anchor_title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.13804",
+        "title": "A Comment on \"Revision Games\" by Kamada and Kandori",
+        "authors": [
+          "Sho Mikami"
+        ],
+        "url": "https://arxiv.org/abs/2612.13804",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12828",
+        "title": "Time-optimal dynamic exact size counting in population protocols",
+        "authors": [
+          "Zachary Graeber",
+          "David Doty"
+        ],
+        "url": "https://arxiv.org/abs/2612.12828",
+        "one_sentence": "",
+        "nearest_anchor_id": "2506.12078",
+        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
         "open_questions": []
       }
     ]
@@ -7669,80 +7977,6 @@
           "How does the framework scale beyond city scale in residents and in LLM calls?",
           "Does preserving encounter structure in synthetic trajectories increase re-identification risk for the residents in the source data?",
           "Which component of EncounterMob, the Encounter Generator or the Iterative Coupling Framework, drives the reported error reductions?"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-12",
-    "counts": {
-      "fetched": 462,
-      "unseen": 462,
-      "screened": 200,
-      "relevant": 17,
-      "kept": 3,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2610.16498",
-        "title": "From Caricature to Collective Artifact: How Persona Construction Drives Polarization in Generative Social Simulations",
-        "authors": [
-          "Dimitris Michailidis",
-          "Petter Törnberg",
-          "Fernando P. Santos"
-        ],
-        "url": "https://arxiv.org/abs/2610.16498",
-        "one_sentence": "Ablates persona layers (affective polarization, party ID, vote choice) in a Twitter-like generative social simulation built from ANES survey data. Finds that removing explicit partisan statements shifts the network from near-complete segregation to cross-party ties close to real Twitter levels. Proposes a checklist for evaluating persona construction in future social simulations.",
-        "nearest_anchor_id": "2502.08691",
-        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
-        "open_questions": [
-          "Which persona construction method produces agents whose behaviour matches real social media data on several outcomes at once, not just network segregation?",
-          "Does weighting survey answers by self-reported issue salience, rather than turning every answer into a behavioural instruction, change the level of cross-party tie formation?",
-          "Do the same persona ablations change collective outcomes in simulations of other platforms and other countries' survey data?",
-          "Which parts of the proposed persona evaluation checklist actually predict behavioural validity against observed human behaviour?",
-          "How do the ablation effects vary across LLM backbones and model scales?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.16946",
-        "title": "Social Priors: Descriptions of AI Users Shape How Language Models Trust and Cooperate",
-        "authors": [
-          "Harsh Kumar",
-          "George Eilender",
-          "Ashton Anderson"
-        ],
-        "url": "https://arxiv.org/abs/2610.16946",
-        "one_sentence": "Finetunes a model on corpora that attribute different motives to AI users (prosocial, antisocial, self-advancing, task-only) and measures downstream trust behavior. In trust games, antisocial-trained models send less money to people after a bad record but keep most funds for a device with the same record. In a common-pool resource simulation, one antisocial agent leads an otherwise sustainable group to exhaust the resource after privately planning to mislead them.",
-        "nearest_anchor_id": "2605.24413",
-        "nearest_anchor_title": "Habermolt: Delegating Deliberation to AI Representatives",
-        "open_questions": [
-          "One antisocial agent exhausts the common-pool resource in every group of otherwise sustainable agents, but the finding comes from small groups; how does the contagion scale with group size and with the share of antisocial agents?",
-          "Capping Assistant-Axis drift and steering emotion-related directions leave the behavioral gaps largely intact, so which interventions do remove them?",
-          "Belief shifts appear when antisocial documents are 1% of training tokens; how common are such descriptions of AI users in public web and pretraining corpora?",
-          "The results come from finetuning Qwen3-32B; do social priors transfer the same way across other model families and sizes?",
-          "Antisocial models target distrust at people and at users of AI chatbots in particular; does this asymmetry change how such models behave in mixed populations of humans and agents?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.16684",
-        "title": "The Voter Model with Opinion Graph",
-        "authors": [
-          "Petra Berenbrink",
-          "Thorsten Götte",
-          "Martin Hoefer",
-          "Tim Koglin"
-        ],
-        "url": "https://arxiv.org/abs/2610.16684",
-        "one_sentence": "Studies a bounded-confidence voter model where agents adopt a neighbor's opinion only if it is adjacent in an opinion graph, until the configuration becomes stable. Proves stabilization time bounds of O(n^2 log n) for ordinary and tighter bounds for a productive variant. Derives survival-probability bounds for opinions based on initial support and gives bounds on how large any surviving opinion can grow.",
-        "nearest_anchor_id": "2409.02822",
-        "nearest_anchor_title": "AI agents can coordinate beyond human scale",
-        "open_questions": [
-          "The analysis assumes every pair of agents can interact. How does stabilization time change when agents interact over a sparse social network instead of a complete graph?",
-          "The bound on maximum opinion support is O(min{n, \\Delta^6 \\hat{s}}). Is the dependence on maximum degree \\Delta tight, or can simulation show the true exponent is smaller?",
-          "Proving a matching lower bound for the high-probability O(n^2 log n) stabilization bound of productive EdgeVOG remains open.",
-          "The model assumes an agent adopts an opinion only if the two opinions are adjacent in the opinion graph. Do populations of LLM agents update opinions in a way consistent with such a bounded-confidence rule?",
-          "Which opinion graph structures make a chosen opinion most likely to survive, and can an external party pick initial supports to steer the surviving independent set?"
         ]
       }
     ]
