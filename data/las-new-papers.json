@@ -16,9 +16,9 @@
     "counts": {
       "fetched": 370,
       "unseen": 370,
-      "screened": 200,
+      "screened": 210,
       "relevant": 18,
-      "kept": 10,
+      "kept": 13,
       "anchors": 20
     },
     "papers": [
@@ -176,6 +176,46 @@
         "nearest_anchor_id": "2502.14143",
         "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
         "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.17089",
+        "title": "Managing AI risk: an insurance perspective",
+        "authors": [
+          "Ofelia Bonesini",
+          "Alessandro Doldi",
+          "Beatrice Ongarato"
+        ],
+        "url": "https://arxiv.org/abs/2612.17089",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16331",
+        "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+        "authors": [
+          "Sam Flanders"
+        ],
+        "url": "https://arxiv.org/abs/2612.16331",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.16489",
+        "title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor",
+        "authors": [
+          "Jun Zhang",
+          "Xiao-Kun Wu",
+          "Tong Qian"
+        ],
+        "url": "https://arxiv.org/abs/2612.16489",
+        "one_sentence": "",
+        "nearest_anchor_id": "2605.13860",
+        "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+        "open_questions": []
       }
     ]
   },
@@ -184,9 +224,9 @@
     "counts": {
       "fetched": 435,
       "unseen": 425,
-      "screened": 230,
+      "screened": 231,
       "relevant": 27,
-      "kept": 18,
+      "kept": 22,
       "anchors": 20
     },
     "papers": [
@@ -459,6 +499,68 @@
         "nearest_anchor_id": "2512.02682",
         "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
         "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15466",
+        "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+        "authors": [
+          "Hongzhou Lin",
+          "Mikhail Belkin"
+        ],
+        "url": "https://arxiv.org/abs/2612.15466",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15240",
+        "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+        "authors": [
+          "Matthew Sharp",
+          "Ole Teutloff",
+          "Bharat Chandar",
+          "Mateo Petel",
+          "Rishi Bommasani"
+        ],
+        "url": "https://arxiv.org/abs/2612.15240",
+        "one_sentence": "",
+        "nearest_anchor_id": "2501.16946",
+        "nearest_anchor_title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15333",
+        "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+        "authors": [
+          "Peter S. Eldridge",
+          "Mateusz Faltyn",
+          "Minh Nguyen"
+        ],
+        "url": "https://arxiv.org/abs/2612.15333",
+        "one_sentence": "",
+        "nearest_anchor_id": "2602.16136",
+        "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14348",
+        "title": "Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer",
+        "authors": [
+          "Jiayi Zhao",
+          "Haitong He",
+          "Kangyu Huang",
+          "Pucheng Shao",
+          "Wenzheng Peng",
+          "Jianfeng Liao",
+          "Zhongyu Li",
+          "Zike Yan"
+        ],
+        "url": "https://arxiv.org/abs/2612.14348",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
       }
     ]
   },
@@ -467,9 +569,9 @@
     "counts": {
       "fetched": 427,
       "unseen": 419,
-      "screened": 235,
-      "relevant": 13,
-      "kept": 13,
+      "screened": 236,
+      "relevant": 14,
+      "kept": 14,
       "anchors": 20
     },
     "papers": [
@@ -665,6 +767,38 @@
         "one_sentence": "",
         "nearest_anchor_id": "2506.12078",
         "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12810",
+        "title": "OPERA Technical Report",
+        "authors": [
+          "Ge Fan",
+          "Chenyi Wang",
+          "Sitong Lu",
+          "Xinran Fan",
+          "Kai Meng",
+          "Cong Luo",
+          "Xinao Wang",
+          "Huabin Chen",
+          "Shuyan Liu",
+          "Huiping Chu",
+          "Jialin Liu",
+          "Minxuan Wu",
+          "Xuwen Wang",
+          "Weimin Li",
+          "Yuanxi Ma",
+          "Fangmei Zhu",
+          "Jinguo Gao",
+          "Nan Zhao",
+          "Yang Fu",
+          "Han Zhu",
+          "Bo Zheng"
+        ],
+        "url": "https://arxiv.org/abs/2612.12810",
+        "one_sentence": "",
+        "nearest_anchor_id": "2602.16136",
+        "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
         "open_questions": []
       }
     ]
