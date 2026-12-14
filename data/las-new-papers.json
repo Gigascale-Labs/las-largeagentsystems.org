@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-12",
+    "counts": {
+      "fetched": 0,
+      "unseen": 0,
+      "screened": 0,
+      "relevant": 0,
+      "kept": 0,
+      "anchors": 20
+    },
+    "papers": []
+  },
+  {
     "date": "2026-12-11",
     "counts": {
       "fetched": 0,
@@ -16,7 +28,7 @@
     "counts": {
       "fetched": 370,
       "unseen": 370,
-      "screened": 210,
+      "screened": 213,
       "relevant": 18,
       "kept": 13,
       "anchors": 20
@@ -226,7 +238,7 @@
       "unseen": 425,
       "screened": 231,
       "relevant": 27,
-      "kept": 22,
+      "kept": 23,
       "anchors": 20
     },
     "papers": [
@@ -561,6 +573,18 @@
         "nearest_anchor_id": "2502.14143",
         "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
         "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14393",
+        "title": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
+        "authors": [
+          "Haocheng Sun"
+        ],
+        "url": "https://arxiv.org/abs/2612.14393",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
       }
     ]
   },
@@ -570,8 +594,8 @@
       "fetched": 427,
       "unseen": 419,
       "screened": 236,
-      "relevant": 14,
-      "kept": 14,
+      "relevant": 22,
+      "kept": 22,
       "anchors": 20
     },
     "papers": [
@@ -799,6 +823,138 @@
         "one_sentence": "",
         "nearest_anchor_id": "2602.16136",
         "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12613",
+        "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation",
+        "authors": [
+          "Wanying He",
+          "Zhentao Li",
+          "Chenying Lin",
+          "Shengxin Xiao",
+          "Min Peng"
+        ],
+        "url": "https://arxiv.org/abs/2612.12613",
+        "one_sentence": "",
+        "nearest_anchor_id": "2506.12078",
+        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.13673",
+        "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+        "authors": [
+          "Laurentiu-Georgian Vasilescu",
+          "Ritvik Gupta",
+          "Pavlos Andreadis"
+        ],
+        "url": "https://arxiv.org/abs/2612.13673",
+        "one_sentence": "",
+        "nearest_anchor_id": "2605.24413",
+        "nearest_anchor_title": "Habermolt: Delegating Deliberation to AI Representatives",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12514",
+        "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+        "authors": [
+          "Hongan Li",
+          "Guoqing Xia",
+          "Lipeng Ma",
+          "Bin Liang",
+          "Sihang Jiang",
+          "Yanghua Xiao",
+          "Bo Xu"
+        ],
+        "url": "https://arxiv.org/abs/2612.12514",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.02682",
+        "nearest_anchor_title": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.13974",
+        "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+        "authors": [
+          "Parag Paul",
+          "Saurabh Sarkar",
+          "Avinash Anand",
+          "Eugene Cheng"
+        ],
+        "url": "https://arxiv.org/abs/2612.13974",
+        "one_sentence": "",
+        "nearest_anchor_id": "2512.16856",
+        "nearest_anchor_title": "Distributional AGI Safety",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.15599",
+        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "authors": [
+          "Nicole Meister",
+          "Hannah Cha",
+          "Mohammed Alsobay",
+          "Alexandra Chouldechova",
+          "P. Alex Dow",
+          "Carlos Guestrin",
+          "Jennifer Wortman Vaughan",
+          "Hanna Wallach",
+          "Tatsunori Hashimoto",
+          "Solon Barocas"
+        ],
+        "url": "https://arxiv.org/abs/2612.15599",
+        "one_sentence": "",
+        "nearest_anchor_id": "2602.16136",
+        "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.14080",
+        "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+        "authors": [
+          "Daniele Comi"
+        ],
+        "url": "https://arxiv.org/abs/2612.14080",
+        "one_sentence": "",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.13402",
+        "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+        "authors": [
+          "Haoxuan Zhu",
+          "Guofeng He",
+          "Ruolin Peng",
+          "Ziyue Tang",
+          "Xuan Zhang",
+          "Yi Chang",
+          "Zhenkun Zhou"
+        ],
+        "url": "https://arxiv.org/abs/2612.13402",
+        "one_sentence": "",
+        "nearest_anchor_id": "2602.16136",
+        "nearest_anchor_title": "Retrieval Collapses When AI Pollutes the Web",
+        "open_questions": []
+      },
+      {
+        "arxiv_id": "2612.12308",
+        "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+        "authors": [
+          "Michael Hardy",
+          "Anka Reuel",
+          "Jodi M. Casabianca",
+          "Hansol Lee",
+          "Benjamin Domingue",
+          "Sanmi Koyejo",
+          "Mykel Kochenderfer"
+        ],
+        "url": "https://arxiv.org/abs/2612.12308",
+        "one_sentence": "",
+        "nearest_anchor_id": "2604.10290",
+        "nearest_anchor_title": "AI Organizations are More Effective but Less Aligned than Individual Agents",
         "open_questions": []
       }
     ]
@@ -8015,102 +8171,6 @@
           "Tier and local stake showed no effect distinguishable from none across 18 outlets in six countries. Do these effects appear in a larger sample of outlets or in other event types?",
           "The study covers two wars and two UN climate conferences in 2022-2024. Does the wire-copy timing result hold for domestic or non-crisis news?",
           "Language models acted as the outlets' editors in the simulation. How well do language-model editors reproduce the observed coverage patterns of real outlets?"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-13",
-    "counts": {
-      "fetched": 421,
-      "unseen": 421,
-      "screened": 200,
-      "relevant": 9,
-      "kept": 4,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2610.17674",
-        "title": "AI Information Synthesis and Content Polarization",
-        "authors": [
-          "Chang Liu",
-          "Yuting Zhu"
-        ],
-        "url": "https://arxiv.org/abs/2610.17674",
-        "one_sentence": "Builds a game-theoretic model where content producers respond strategically to AI information synthesis by reallocating capacity between shared and differentiated content. Finds that as AI reliability increases, consumer substitution toward AI causes producers to increase content polarization despite AI itself providing balanced information.",
-        "nearest_anchor_id": "2501.16946",
-        "nearest_anchor_title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
-        "open_questions": [
-          "Does the predicted shift of producer capacity toward horizontally differentiated content appear in real content markets after AI assistants become available?",
-          "Do the three reliability phases reproduce in an agent-based simulation with LLM consumers and LLM content producers rather than in the analytic model?",
-          "How much competition among content producers is needed to cancel the polarization effect?",
-          "What happens when the AI synthesizer trains on the content producers' output, so that producer polarization feeds back into AI reliability?",
-          "Does the result hold when consumers learn about AI reliability over repeated rounds instead of knowing it?",
-          "Can content polarization in this setting be measured from public interaction logs or scraped content, given the model defines it as capacity allocated to horizontal versus vertical information?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.18336",
-        "title": "Strategic Multi-Agent Resource Allocation via Statistical Contracts",
-        "authors": [
-          "Ben Chugg",
-          "Michael I. Jordan",
-          "Aaditya Ramdas"
-        ],
-        "url": "https://arxiv.org/abs/2610.18336",
-        "one_sentence": "Formulates a statistical contract framework where a principal allocates resources among agents who may be null or non-null based on data they submit. Uses e-values to define allocation regions that limit payoffs to null agents while supporting online arrivals and post-hoc risk control.",
-        "nearest_anchor_id": "2509.10147",
-        "nearest_anchor_title": "Virtual Agent Economies",
-        "open_questions": [
-          "The contract guarantees hold under assumed agent rationality and known loss functions. How do the allocation guarantees degrade when agents misreport or choose strategies outside the assumed model?",
-          "The framework treats agents as acting independently. What happens to allocation to null agents when groups of agents coordinate their entry and data generation?",
-          "The closed-form approximations trade accuracy for interpretability. How much allocation efficiency do they lose against the polynomial-time linear optimization across problem sizes?",
-          "The online variant makes irrevocable decisions under time-uniform error control. How does its allocation to non-null agents compare with the batch mechanism under realistic arrival orders?",
-          "The participation analysis gives conditions under which entry is profitable for a non-null agent. Do autonomous LLM agents, acting as contract participants, actually enter when those conditions hold?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.18158",
-        "title": "When and How Order-Flow Interventions Work After Dealers Adapt",
-        "authors": [
-          "Guanghao Wu",
-          "Zhuo Cai",
-          "Zhidong Li",
-          "Shoujin Wang"
-        ],
-        "url": "https://arxiv.org/abs/2610.18158",
-        "one_sentence": "Proposes SOFA, an order-flow allocation contract that scores market states, schedules intervention strength, and routes customer orders toward tighter dealer quotes. Tests the method across 20 independently trained dealer populations in an ABIDES market simulation, measuring changes in execution cost.",
-        "nearest_anchor_id": "2509.10147",
-        "nearest_anchor_title": "Virtual Agent Economies",
-        "open_questions": [
-          "Can an order-flow contract lower low-risk execution cost without raising high-risk execution cost?",
-          "Does the gain from state-aligned timing survive when dealer agents use learning algorithms other than the one trained here?",
-          "How does the State Scorer perform when trained on real public market data instead of lagged simulated data?",
-          "Do learning dealers settle on persistently wide quotes through tacit collusion, and does a public order-flow contract change that?",
-          "What venue objectives justify weighting low-risk execution cost more than 1.38 times high-risk cost?",
-          "Does the announced commitment schedule remain effective when dealers can learn to predict or game the schedule?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.17672",
-        "title": "Encounter-Driven City-Scale Human Mobility Generation with Large Language Models",
-        "authors": [
-          "Chao Li",
-          "Renhe Jiang",
-          "Chuan Xiao",
-          "Jiawei Wang"
-        ],
-        "url": "https://arxiv.org/abs/2610.17672",
-        "one_sentence": "Proposes EncounterMob, an LLM framework generating individual mobility trajectories jointly with population-level encounter structure. Tests on Japan and NYC mobility datasets against baselines on encounter and personal mobility metrics.",
-        "nearest_anchor_id": "2502.08691",
-        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
-        "open_questions": [
-          "Does the encounter recovery protocol transfer to cities outside Japan and NYC?",
-          "Can encounter-aware generated mobility reproduce downstream population-level outcomes such as epidemic spread or information cascades?",
-          "How does the framework scale beyond city scale in residents and in LLM calls?",
-          "Does preserving encounter structure in synthetic trajectories increase re-identification risk for the residents in the source data?",
-          "Which component of EncounterMob, the Encounter Generator or the Iterative Coupling Framework, drives the reported error reductions?"
         ]
       }
     ]
