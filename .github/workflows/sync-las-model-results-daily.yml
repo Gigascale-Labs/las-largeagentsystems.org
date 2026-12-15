@@ -1,0 +1,36 @@
+name: Daily LAS Model Results Sync
+
+on:
+  schedule:
+    # 10:00 UTC daily. glassriver has no scheduled run yet (see its issue on
+    # a cloud-API workflow); its data changes when a local backfill is pushed.
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync model results
+        run: node scripts/sync-las-model-results.mjs
+
+      - name: Commit and push if changed
+        run: |
+          if [ -z "$(git status --porcelain data/las-model-results.json)" ]; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "las-model-results-sync[bot]"
+          git config user.email "bot@largeagentsystems.org"
+          git add data/las-model-results.json
+          ROWS=$(jq '.rows | length' data/las-model-results.json)
+          git commit -m "chore: sync model results from glassriver ($ROWS rows) [skip ci]"
+          git push
