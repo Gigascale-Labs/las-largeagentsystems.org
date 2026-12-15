@@ -37,6 +37,11 @@ function trimRow(row) {
 }
 
 const res = await fetch(SOURCE_URL);
+if (res.status === 404) {
+  // glassriver has not published results.json yet: keep the committed file.
+  console.log(`No results published yet (404 for ${SOURCE_URL}). Nothing to do.`);
+  process.exit(0);
+}
 if (!res.ok) {
   console.error(`Fetch failed ${res.status} for ${SOURCE_URL}`);
   process.exit(1);
