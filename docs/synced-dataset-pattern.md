@@ -9,6 +9,7 @@ same way. Follow this shape for the next one; do not invent a fourth.
 | `/` canon sections | Airtable | daily | `data/las-canon.airtable.json` |
 | `/events` | `Gigascale-Labs/las-conferences` | Mondays 21:00 UTC | `data/las-conferences-events.json` |
 | `/papers` | `Gigascale-Labs/las-new-papers` | daily 09:00 UTC | `data/las-new-papers.json` |
+| `/results` | `Gigascale-Labs/glassriver` | daily 10:00 UTC | `data/las-model-results.json` |
 
 `/papers` is the most recent and the closest to this document. Read
 `scripts/sync-las-new-papers.mjs`, `lib/papers-data.ts`,

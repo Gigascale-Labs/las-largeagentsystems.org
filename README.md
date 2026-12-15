@@ -44,6 +44,7 @@ writes submissions into the Airtable Pending Queue table through it
 | `npm test` | Node's test runner over `tests/*.test.mts` |
 | `npm run sync:airtable` | Refresh `data/las-canon.airtable.json` |
 | `npm run sync:las-conferences-events` | Refresh `data/las-conferences-events.json` |
+| `npm run sync:las-model-results` | Refresh `data/las-model-results.json` |
 | `npm run sync:las-new-papers` | Refresh `data/las-new-papers.json` |
 
 ## Routes
@@ -55,6 +56,7 @@ writes submissions into the Airtable Pending Queue table through it
 | `/events/feed.xml` | Atom feed, served byte for byte | `data/las-conferences-events.xml` |
 | `/papers` | Paper listings and a papers-per-day chart | `data/las-new-papers.json` |
 | `/papers/feed.xml` | Atom feed, served byte for byte | `data/las-new-papers-feed.xml` |
+| `/results` | Model results aggregated across papers. Not in the nav yet | `data/las-model-results.json` |
 | `/survey` | Canon plus a public contribution form | `data/las-canon.airtable.json`, Airtable |
 
 ## Data
@@ -67,6 +69,7 @@ workflow and a commit. Two the server fetches at render time.
 | Canon | Airtable base `apps8rBIORsmE7ij8` | `scripts/sync-airtable.mjs` → `data/las-canon.airtable.json` | Cron 06:00 UTC daily |
 | Events | `Gigascale-Labs/las-conferences` | `scripts/sync-las-conferences-events.mjs` → `data/las-conferences-events.json` | Cron Mondays 22:00 UTC |
 | Papers | `Gigascale-Labs/las-new-papers` | `scripts/sync-las-new-papers.mjs` → `data/las-new-papers.json` | Cron 09:00 UTC daily |
+| Model results | `Gigascale-Labs/glassriver` | `scripts/sync-las-model-results.mjs` → `data/las-model-results.json` | Cron 10:00 UTC daily |
 | Agent usage stats | `Gigascale-Labs/las-usage-stats` | `lib/usage-stats.ts`, `fetch` | Per render, 86400 s revalidate |
 | Org map | `Gigascale-Labs/map.largeagentsystems.org` | `lib/org-map.ts`, `fetch` | Per render, 86400 s revalidate |
 
