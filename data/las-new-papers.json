@@ -2,11 +2,11 @@
   {
     "date": "2026-12-15",
     "counts": {
-      "fetched": 187,
-      "unseen": 187,
-      "screened": 187,
-      "relevant": 11,
-      "kept": 2,
+      "fetched": 356,
+      "unseen": 354,
+      "screened": 282,
+      "relevant": 22,
+      "kept": 9,
       "anchors": 20
     },
     "papers": [
@@ -48,6 +48,166 @@
           "The result assumes a bounded signal independent of Gaussian noise; does s remain at most 1 when the signal is unbounded or correlated with the noise?",
           "Equilibrium uniqueness holds in a natural class of budget-balanced linear contracts; what happens under nonlinear or non-budget-balanced contracts?",
           "The calibrated market uses finitely many managers; how do inefficiency and redistribution scale as the number of managers grows large?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.24445",
+        "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+        "authors": [
+          "Yoel Rodrigues",
+          "Nikhilesh Singh",
+          "Alessandro Pegoraro",
+          "Marco Arazzi",
+          "Mohammadreza Rostami",
+          "Vasisht Duddu",
+          "Gianluca Lax",
+          "Lichao Wu",
+          "Alexandra Dmitrienko",
+          "Antonino Nocera",
+          "Ahmad-Reza Sadeghi",
+          "Phillip Rieger"
+        ],
+        "url": "https://arxiv.org/abs/2612.24445",
+        "one_sentence": "Builds Akvan, a distributed, fault-tolerant, self-improving LLM-powered worm running across many low-cost IoT devices without centralized infrastructure. Shows traditional worm-containment strategies fail to eliminate it in a controlled testbed.",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": [
+          "Which containment strategies reduce the spread of a distributed, self-improving LLM worm when no single device is indispensable? The paper only outlines directions for partial mitigation and does not test them.",
+          "How does worm persistence vary with the fraction of unprotected devices in a population? The paper reports that the worm survives removal of large fractions of infected devices but does not state a threshold.",
+          "Does exploit quality keep improving across generations when inherited strategies are passed on, or does it saturate? The paper reports improvement across generations in an isolated testbed without stating a limit.",
+          "What aggregate signals in network traffic identify a worm that performs LLM inference once per device type and then spreads without further inference?",
+          "How do multiple independent self-improving worms interact when they compete for the same unprotected devices?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.24593",
+        "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
+        "authors": [
+          "Qiankun Zhong",
+          "Hiromu Yakura",
+          "Prateek Gupta",
+          "Thomas Eisenmann",
+          "Iyad Rahwan"
+        ],
+        "url": "https://arxiv.org/abs/2612.24593",
+        "one_sentence": "Combines agent-based models grounded in cultural evolutionary theory with LLM simulations of common-pool resource and job-market signaling games. Finds social learning and norm formation support cooperation, with some divergence between ABM and LLM results.",
+        "nearest_anchor_id": "2502.14143",
+        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
+        "open_questions": [
+          "Why do LLM agent outcomes diverge from agent-based model predictions in some models and not others in the job-market signaling game?",
+          "Do social learning and norm formation sustain cooperation at population sizes far larger than the groups tested here?",
+          "Which interaction channel drives cooperation among LLM agents: communication, sanctioning, or observation of others' payoffs?",
+          "Do norms formed in one game transfer when the same agents move to a different game with different incentives?",
+          "Do the norms LLM agents report in their stated beliefs match the strategies they actually play?",
+          "Do the cooperation mechanisms found in these games hold in mixed groups of humans and LLM agents?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.24667",
+        "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+        "authors": [
+          "Rossi Abi-Rafeh",
+          "Guillaume Aimard",
+          "Yiyuan Chen",
+          "Mihai Codreanu",
+          "Zanna Iscenko",
+          "Joseph Levine",
+          "Shree Pandya",
+          "Vivek Sampathkumar",
+          "Scott Strand",
+          "Jacob Light",
+          "Natalia Ordaz Reynoso",
+          "Arthur Turrell",
+          "Daniel Rock",
+          "Anu Madgavkar",
+          "Fabien Curto Millet",
+          "James Manyika"
+        ],
+        "url": "https://arxiv.org/abs/2612.24667",
+        "one_sentence": "Analyzes 60 million de-identified Gemini and Google AI interactions across 151 countries to measure AI diffusion patterns. Reports that a small set of work activities drives most AI usage, and quantifies demographic and geographic adoption gaps.",
+        "nearest_anchor_id": "2605.13860",
+        "nearest_anchor_title": "The Moltbook Observatory Archive: an incremental dataset of agent-only social network activity",
+        "open_questions": [
+          "AI usage covers at least half of a job's activities in only 11% of jobs; does this share rise over time as models improve?",
+          "Internet access explains part of the cross-country AI reach gap, cutting it from 26x to 7x between top and bottom quintiles; which other factors explain the remaining gap?",
+          "Work-related AI usage mirrors local economic activity in the US and Europe; does AI adoption cause changes in local employment and wages, or only follow them?",
+          "Young adults aged 18-34 adopt AI at twice the per capita rate of adults aged 45-64; does this gap narrow, persist or widen as cohorts age?",
+          "250 of 2,083 O*NET detailed work activities generate 73% of work-related AI usage; what distinguishes these activities from the rest?",
+          "Nine in ten consumer conversations happen outside work; how does non-work AI use change household production and time allocation?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.24761",
+        "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
+        "authors": [
+          "Keita Nishimoto"
+        ],
+        "url": "https://arxiv.org/abs/2612.24761",
+        "one_sentence": "Models communication-latency disparities among LLM agents via an Iterated Game with Communication Latency framework. Simulations show low-latency agents exploit high-latency agents under certain conditions in Prisoner's Dilemma-type games.",
+        "nearest_anchor_id": "2510.22422",
+        "nearest_anchor_title": "Group size effects and collective misalignment in LLM multi-agent systems",
+        "open_questions": [
+          "Which conditions make latency asymmetry increase exploitation of high-latency agents, and which remove the effect?",
+          "Do mechanism-level fixes, such as latency-aware turn scheduling or compensation for slow agents, restore cooperation under resource disparity?",
+          "Does the exploitation pattern persist beyond two-player iterated games, in populations of many agents with heterogeneous latency?",
+          "Do other resource disparities, such as context length, token budget or model size, produce the same exploitation as communication latency?",
+          "Do the simulated latency effects reproduce in physically embodied agents whose communication is constrained by real networks?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.24388",
+        "title": "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI",
+        "authors": [
+          "Tomohiro Hirano",
+          "Keiichi Kishi"
+        ],
+        "url": "https://arxiv.org/abs/2612.24388",
+        "one_sentence": "Constructs a dynamic general-equilibrium innovation model where uncertainty over whether AI benefits labor or capital necessarily produces a stock-price bubble. Shows bubbles cannot fully shift to other assets without halting growth, and land carries a bubble if AI replaces labor.",
+        "nearest_anchor_id": "2509.01063",
+        "nearest_anchor_title": "An Economy of AI Agents",
+        "open_questions": [
+          "The model infers that AI stock prices contain a bubble whenever uncertainty about who gains from AI persists, but does not test this against market data. How large is the bubble component in observed AI-related equity prices?",
+          "The model predicts that land carries a bubble if AI replaces labor and capital keeps gaining. Do land and real-estate prices in AI-intensive regions move with measures of AI capital share?",
+          "Uncertainty about whether AI replaces or complements labor drives the result, yet the abstract gives no empirical measure of that uncertainty. How can the uncertainty be measured from observable data such as option prices, forecasts or news text?",
+          "The equilibrium is globally unique only under certain conditions, which the abstract does not state. Which parameter ranges break uniqueness, and what happens to the bubble outside them?",
+          "The model treats workers, capital and entrepreneurs as the groups that may gain from AI. What happens to the bubble result when autonomous AI agents act as asset holders or traders themselves?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.24960",
+        "title": "The Organization of Reserve Capacity",
+        "authors": [
+          "Luiz Carpizo",
+          "Timo Hiller"
+        ],
+        "url": "https://arxiv.org/abs/2612.24960",
+        "one_sentence": "Models organizations jointly choosing reserve capacity and directed access links to others' reserves. Finds strict Nash equilibria produce core-periphery structures, and shows reserve subsidy design depends on whether link weights adjust.",
+        "nearest_anchor_id": "2509.10147",
+        "nearest_anchor_title": "Virtual Agent Economies",
+        "open_questions": [
+          "Does a core-periphery structure still emerge when organizations adjust reserves and access links by learning rather than by equilibrium selection?",
+          "How do correlated shocks across organizations change the finding that higher returns to ordinary activity raise aggregate reserves while every organization becomes more exposed to shortages?",
+          "What reserve subsidy level is optimal when link weights adjust, and how does it depend on network size and link cost?",
+          "Do observed inter-organization reserve-sharing networks, such as hospital transfer or mutual-aid systems, show the predicted core-periphery pattern?",
+          "Which equilibria exist outside the strict Nash refinement, and are they also core-periphery?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.24576",
+        "title": "How does food system diversification influence the impacts of crop yield shocks? A global Computable General Equilibrium analysis",
+        "authors": [
+          "Pablo de la Vega",
+          "Wolfgang Britz"
+        ],
+        "url": "https://arxiv.org/abs/2612.24576",
+        "one_sentence": "Runs a global Computable General Equilibrium model with about 130 regions and 80 sectors, shocked by four decades of observed crop yield changes. Regresses simulated GDP and calorie supply changes on diversification metrics at production, market, and diet scales.",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": [
+          "Do the stabilizing and amplifying effects of diversification persist when yield shocks hit in consecutive years rather than one at a time?",
+          "Do diversification metrics computed at country level predict the same outcomes as metrics computed at household or sub-national level?",
+          "How much of the measured yield variability from the last four decades is attributable to correlated shocks across regions rather than independent country-level shocks?",
+          "Would an agent-based model of producers, traders and consumers reproduce the sign reversals in diversification effects that the CGE regressions report?"
         ]
       }
     ]
