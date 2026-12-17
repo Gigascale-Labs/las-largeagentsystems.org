@@ -1,5 +1,137 @@
 [
   {
+    "date": "2026-12-16",
+    "counts": {
+      "fetched": 322,
+      "unseen": 322,
+      "screened": 200,
+      "relevant": 14,
+      "kept": 6,
+      "anchors": 20
+    },
+    "papers": [
+      {
+        "arxiv_id": "2612.26081",
+        "title": "Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity",
+        "authors": [
+          "Andrey Pudovikov",
+          "Baoxiang Wang",
+          "Hongyuan Zha"
+        ],
+        "url": "https://arxiv.org/abs/2612.26081",
+        "one_sentence": "Derives the price of anarchy for first-price auctions assigning requests to model providers under distributional ambiguity.Shows welfare share scales with coverage parameter and tests the bound on markets built from EmbedLLM and xRouteBench evaluations.",
+        "nearest_anchor_id": "2509.10147",
+        "nearest_anchor_title": "Virtual Agent Economies",
+        "open_questions": [
+          "The welfare bound covers first-price auctions only. Do second-price, all-pay or hybrid formats give different welfare shares under the same coverage condition?",
+          "Coverage kappa is a parameter of the model, not a measured quantity. How large is the coverage of real LLM providers' forecasts of rival values in a routing market?",
+          "The analysis assumes exact or approximate equilibrium. Do learning agents that bid in a repeated first-price routing market converge to the predicted welfare share?",
+          "The welfare floor is computed on two markets from EmbedLLM and nine from xRouteBench. Does the 0.1 to 44.9 percentage point range hold on routing markets built from other public model-evaluation datasets?",
+          "Three providers suffice to approach the bound. How does welfare change when providers enter, exit, or collude over repeated request assignment?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.25838",
+        "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+        "authors": [
+          "Arjhun Swaminathan",
+          "Alex Kreischer",
+          "Justin Szczepaniak",
+          "Joel Naoki Christoph"
+        ],
+        "url": "https://arxiv.org/abs/2612.25838",
+        "one_sentence": "Models AI developers who strategically conceal training compute or risk evaluations under a risk-weighted compute permit regime.Derives conditions for deterrence and shows capped fines can leave profitable non-compliance when concealment of both quantities is cheap.",
+        "nearest_anchor_id": "2603.23471",
+        "nearest_anchor_title": "Regulating AI Agents",
+        "open_questions": [
+          "What audit rate deters joint concealment of compute and risk when the regulator does not know the developer's concealment technology?",
+          "How do fine caps in real regimes, such as the EU AI Act turnover cap, map to the deterrence condition for specific developer sizes?",
+          "Does the single-developer, single-regulator model hold when many developers trade permits in a market and condition their concealment on each other?",
+          "What fraction of audits recover both compute and risk in practice?",
+          "How accurate are developer-reported training compute figures against independent measurement?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.26238",
+        "title": "Predicting a National Survey Without Its Data",
+        "authors": [
+          "Jose Luis Florez",
+          "Veronica Lezana"
+        ],
+        "url": "https://arxiv.org/abs/2612.26238",
+        "one_sentence": "Compares a synthetic population of 20,000 LLM respondents (DeepMimic) against a published Spanish consumer-confidence survey.Measures overlap across 22 variables, finding 98.1% mean distributional overlap and 0.66 percentage point mean absolute error.",
+        "nearest_anchor_id": "2502.08691",
+        "nearest_anchor_title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+        "open_questions": [
+          "Can a synthetic population of LLM respondents reproduce survey items on the national economy, the labour market and prices, which the evaluation excludes because partisanship conditions them?",
+          "Does the match between synthetic and surveyed response distributions hold for surveys outside Spain and outside consumer confidence?",
+          "Which parts of the synthetic pipeline drive the fit: the generated life histories, the model used, or the sample size of 20,000 respondents?",
+          "How well do synthetic respondents reproduce joint distributions and subgroup cross-tabulations, rather than the marginal category shares reported here?",
+          "Does the method predict survey results ahead of fielding, rather than matching a survey already published at evaluation time?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.26621",
+        "title": "Dependency-based framework for assessing the partitionability of dynamic agent-based economic models",
+        "authors": [
+          "Claudia Graf",
+          "Patrik Christen"
+        ],
+        "url": "https://arxiv.org/abs/2612.26621",
+        "one_sentence": "Builds a dependency-based framework to assess how interaction structure affects partitionability of agent-based economic models.Applies it to a goods-market prototype and the INET Oxford macromodel, measuring cross-partition transaction shares under disruption.",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": [
+          "Does dependency alignment under a fixed partitioning scheme stay stable in agent-based economic models with endogenous network formation, where agents re-choose trading partners over time?",
+          "Which partitioning scheme performs best when shocks are not regional but hit a single industry or a single large firm?",
+          "How much wall-clock speedup does dependency-aligned partitioning give in a running parallel simulation, compared with the cross-partition transaction counts used as a proxy?",
+          "Can a monitor detect persistent deterioration of dependency alignment online and trigger repartitioning during a run?",
+          "Do the partitionability results hold for agent-based models of social networks and financial systems, not only goods markets and macromodels?",
+          "How does partitionability change when agents are large language models whose interaction choices are not specified by model equations?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.26457",
+        "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+        "authors": [
+          "Jinguang Gu",
+          "Zixiang Meng",
+          "Haijiang Liu"
+        ],
+        "url": "https://arxiv.org/abs/2612.26457",
+        "one_sentence": "Introduces SemC2F, a framework using option hierarchy structure to predict cross-national survey response distributions.Evaluates on World Values Survey Wave 7 across 63 countries, improving distributional alignment metrics over baselines.",
+        "nearest_anchor_id": "2409.10568",
+        "nearest_anchor_title": "On the limits of agency in agent-based models",
+        "open_questions": [
+          "Fine-tuned language models predict group-level survey response distributions well for seen questions, but accuracy on unseen questions stays low. How far can semantic grouping of options generalise to questions absent from training?",
+          "The framework is tested on World Values Survey Wave 7 across 63 countries only. Does the same coarse-to-fine option grouping hold on other survey programmes, such as the European Social Survey or Pew Global Attitudes?",
+          "Predicted response distributions match survey aggregates, but no test checks whether the same models reproduce joint structure, such as correlations between items within a country. Do distribution-matched models preserve item-level covariance?",
+          "Group-level distribution matching is reported for 63 countries without a breakdown by country representation in pretraining data. Does prediction error track how much text from each country appears in public web corpora?"
+        ]
+      },
+      {
+        "arxiv_id": "2612.26479",
+        "title": "Stochastic Generalised Second-Price Auctions",
+        "authors": [
+          "Olivier Jeunen",
+          "Eric Koepke",
+          "Benjamin Wang"
+        ],
+        "url": "https://arxiv.org/abs/2612.26479",
+        "one_sentence": "Studies score-perturbation methods for randomizing Generalised Second-Price ad auctions to make exploration identifiable.Replays 100 million production auctions under four exploration strategies, measuring revenue cost versus epsilon-greedy baselines.",
+        "nearest_anchor_id": "2509.10147",
+        "nearest_anchor_title": "Virtual Agent Economies",
+        "open_questions": [
+          "Do advertisers change their bidding strategy once scores carry Fréchet noise, and does the incentive-compatibility result hold for bidders who are not value-maximising?",
+          "How much does score perturbation improve off-policy evaluation and ranking-model learning in practice?",
+          "Does Fréchet score perturbation reduce allocation concentration across advertisers over many rounds, or does the near-tie focus preserve incumbents?",
+          "How do the revenue cost and reallocation rate of scale-invariant randomisation compare under auction formats other than Generalised Second-Price, such as first-price or multi-slot variants?",
+          "What happens to revenue and reserve-price incidence when many advertisers are themselves autonomous bidding agents that adapt to the exploration noise?"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "counts": {
       "fetched": 356,
@@ -8553,113 +8685,6 @@
           "How does the window length m change the informativeness of risky-action herds and the welfare of the imitation-maximising equilibrium?",
           "Does the welfare ranking of equilibria still hold when adoption costs are correlated across agents rather than private and independent?",
           "Do observed adoption cascades in real markets match the predicted link between herd size and herd informativeness?"
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-10-17",
-    "counts": {
-      "fetched": 178,
-      "unseen": 178,
-      "screened": 178,
-      "relevant": 12,
-      "kept": 5,
-      "anchors": 20
-    },
-    "papers": [
-      {
-        "arxiv_id": "2610.24792",
-        "title": "Strategic Origins of Network Structure",
-        "authors": [
-          "Christoph Riedl",
-          "Rory Smead"
-        ],
-        "url": "https://arxiv.org/abs/2610.24792",
-        "one_sentence": "Introduces a 'game-graph equilibrium' model where network structure emerges as the stable outcome of payoff-driven partner-choice dynamics. Proves two-type games yield exactly four topological classes, generalizing to K^K classes for K types. Applies mechanistic inference to real networks including international trade, recovering interpretable game-theoretic parameters and predicting unseen topologies.",
-        "nearest_anchor_id": "2506.12078",
-        "nearest_anchor_title": "Modeling Earth-Scale Human-Like Societies with One Billion Agents",
-        "open_questions": [
-          "Can mechanistic inference recover generating games from networks formed by LLM agents that choose partners?",
-          "Does the game-graph equilibrium framework describe networks with more than two agent types in practice, given the claim of K^K topological classes?",
-          "Do the four core-periphery equilibria separate cooperative from exploitative dynamics in empirical networks beyond international trade?",
-          "How does mechanistic inference behave when partner choice is partly constrained by cost, distance or platform rules rather than payoffs alone?",
-          "Which real-world networks reject the hard game-theoretic manifold constraint, and what structures do they show instead?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.24865",
-        "title": "A general mechanism for collective foraging: percolating recruitment cascades coupled to a maximum-entropy",
-        "authors": [
-          "Galen J. Wilkerson"
-        ],
-        "url": "https://arxiv.org/abs/2610.24865",
-        "one_sentence": "Models foraging recruitment as a linear-threshold contagion cascade on a communication network coupled to physical movement. Shows the coupling between network and space self-limits coordination without parameter tuning, producing recruitment, patch-leaving, and Levy search behaviors. Reports up to 7.6x harvest gains over solitary search for sparse, clustered resources, vanishing when search is already easy.",
-        "nearest_anchor_id": "2503.13395",
-        "nearest_anchor_title": "Causal Emergence 2.0: Quantifying emergent complexity",
-        "open_questions": [
-          "The harvest gain reaches 7.6x solitary search when resources are sparse and clustered, and falls to nothing when search is easy. Where in the resource-field parameter space does the gain cross zero?",
-          "Does the self-limiting cascade window survive agents with heterogeneous thresholds, noisy sensing, or agents that misreport discoveries?",
-          "The model couples a communication network to physical motion. Does the same percolating-recruitment mechanism produce self-limiting coordination in agent populations where the network is not embedded in space, such as online information cascades?",
-          "Does the claimed cascade window appear in recorded foraging data from real swarms, not only in the model?",
-          "Percolating cascades give a large return on minimal communication. Can an adversary exploit the degree-normalized activation rule to drive a swarm to a false resource?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.24833",
-        "title": "Measuring Consensus in AI Agent Networks",
-        "authors": [
-          "Jin Gao"
-        ],
-        "url": "https://arxiv.org/abs/2610.24833",
-        "one_sentence": "Introduces an evaluation framework tracking how AI agents' stated positions converge during negotiation, using position trajectories and dispersion metrics. Tests it on two case studies (staffing decisions, contract reconciliation) across 1,872 runs. Finds explanation-sharing correlates with accuracy, and separates agent convergence from task correctness.",
-        "nearest_anchor_id": "2605.24413",
-        "nearest_anchor_title": "Habermolt: Delegating Deliberation to AI Representatives",
-        "open_questions": [
-          "The framework tracks consensus in two case studies with small agent groups; does it scale to networks of hundreds or thousands of agents?",
-          "Results associate sharing explanations with more accurate group decisions, but the abstract does not establish a causal link; what happens to accuracy when explanation sharing is suppressed or forced?",
-          "The second task shows persistent disagreement despite accurate aggregate answers; which network topologies or message-passing rules remove that residual dispersion?",
-          "The case studies use agents only; how do stated positions converge when humans take part in the same exchange?",
-          "The framework measures consensus from publicly stated positions; does the stated position match the agent's internal state, and can divergence between them be detected?",
-          "Membership-change experiments give a complementary evaluation; which model families or mixtures of models shift the convergence trajectories?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.24819",
-        "title": "Rating Multiple Agents with Career Concerns",
-        "authors": [
-          "Huseyin Yildirim"
-        ],
-        "url": "https://arxiv.org/abs/2610.24819",
-        "one_sentence": "Designs optimal rating mechanisms for multiple career-concerned agents with correlated talent, using a relaxed Bayes-plausibility condition for closed-form solutions. Shows confidential ratings combine full-disclosure wages with Fisher-score-based incentives, shifting between relative-performance and team-based ratings depending on informativeness. Characterizes when public ratings require full versus partial disclosure based on cost heterogeneity and effort spillovers.",
-        "nearest_anchor_id": "2502.14143",
-        "nearest_anchor_title": "Multi-Agent Risks from Advanced AI",
-        "open_questions": [
-          "Optimal ratings are derived for career-concerned agents with correlated talents, but the results assume agents are human workers; does the same rating design hold when the rated agents are AI agents whose \"career concerns\" are reputation scores in a marketplace?",
-          "The analysis treats a single principal rating a fixed set of agents; what happens when many principals rate overlapping pools of agents and ratings become public across platforms?",
-          "Confidential ratings are shown to be preferred by the principal and public ratings by the agents, inferred from the model; does this conflict appear in real rating or pay-transparency settings?",
-          "The closed-form rating relies on relaxing Bayes plausibility to linear orthogonality, exact under normality; how large is the effort-bound error for non-normal priors such as heavy-tailed talent distributions?",
-          "Partial disclosure arises under large cost heterogeneity or strong effort spillovers; which empirical levels of cost heterogeneity and spillover occur in agent populations that complete tasks jointly?"
-        ]
-      },
-      {
-        "arxiv_id": "2610.24562",
-        "title": "No-Regret Revenue Maximization in Sequential Market Making Under Inventory Constraints",
-        "authors": [
-          "Davide Maran",
-          "Marcello Restelli",
-          "Francesco Emanuele Stradi"
-        ],
-        "url": "https://arxiv.org/abs/2610.24562",
-        "one_sentence": "Studies regret-minimizing algorithms for a market maker setting bid/ask prices under unknown valuations and inventory constraints over T rounds. Shows regret and inventory bounds scale as T^(2/3) with binary trade feedback, improving to square-root-T with full order book data. Proves a lower bound showing tighter inventory limits force higher minimum regret.",
-        "nearest_anchor_id": "2509.10147",
-        "nearest_anchor_title": "Virtual Agent Economies",
-        "open_questions": [
-          "Does the regret bound hold when several learning market makers compete in the same market instead of one acting alone?",
-          "How do the algorithms perform against strategic traders who adapt their valuations or time their orders to the posted prices?",
-          "Do the T^(2/3) and sqrt(T) bounds survive non-stationary buyer and seller valuations?",
-          "Can the lower bound linking tighter inventory limits to higher regret be extended to settings with multiple assets or correlated inventories?",
-          "How do the algorithms behave on real order book data, where the feedback on failed trades is partial rather than complete?"
         ]
       }
     ]
