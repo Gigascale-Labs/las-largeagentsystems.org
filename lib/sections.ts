@@ -1,10 +1,10 @@
 /**
  * The links in the nav, in order.
  *
- * Two kinds sit in one list because the nav renders them identically and the
- * order matters across both: an anchor on the home page (`id`) and a page of
- * its own (`href`). Before this held both, About could only go after every
- * anchor, which is not where it belongs.
+ * Two kinds sit in one list because the nav renders them identically: an
+ * anchor on the home page (`id`) and a page of its own (`href`). Anchors come
+ * first, in the order the home page shows their sections. The home page links
+ * none of the pages, so they follow.
  *
  * The home page still renders "The approach" (#help) and "Take action"
  * (#start); they are reachable by scrolling, just not listed here. #join is
@@ -18,8 +18,8 @@ export type NavLink = { label: string } & (
 export const NAV_LINKS: readonly NavLink[] = [
   { id: "problem", label: "The Problem" },
   { id: "map", label: "Org Map" },
-  { href: "/about", label: "About" },
   { id: "join", label: "Community" },
+  { href: "/about", label: "About" },
   { href: "/survey", label: "Survey" },
   { href: "/events", label: "Events" },
 ] as const;
