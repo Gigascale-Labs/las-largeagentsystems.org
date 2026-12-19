@@ -22,7 +22,6 @@ export const NAV_LINKS: readonly NavLink[] = [
   { id: "join", label: "Community" },
   { href: "/survey", label: "Survey" },
   { href: "/events", label: "Events" },
-  { href: "/papers", label: "Papers" },
 ] as const;
 
 /** Where a nav link points: a home-page anchor, or a page. */

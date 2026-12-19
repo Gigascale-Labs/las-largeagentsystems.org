@@ -54,8 +54,6 @@ writes submissions into the Airtable Pending Queue table through it
 | `/` | Landing page: framing, two charts, threat models, focus areas, research agendas, org map link | Static copy in `app/components/`, plus two live CSV fetches |
 | `/events` | Conference and event listings | `data/las-conferences-events.json` |
 | `/events/feed.xml` | Atom feed, served byte for byte | `data/las-conferences-events.xml` |
-| `/papers` | Paper listings and a papers-per-day chart | `data/las-new-papers.json` |
-| `/papers/feed.xml` | Atom feed, served byte for byte | `data/las-new-papers-feed.xml` |
 | `/results` | Model results aggregated across papers. Not in the nav yet | `data/las-model-results.json` |
 | `/survey` | Canon plus a public contribution form | `data/las-canon.airtable.json`, Airtable |
 
