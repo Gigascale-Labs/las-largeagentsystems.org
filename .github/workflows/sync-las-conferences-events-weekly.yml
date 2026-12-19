@@ -28,7 +28,7 @@ jobs:
       - name: Check for changes
         id: check
         run: |
-          if [ -n "$(git status --porcelain data/las-conferences-events.json)" ]; then
+          if [ -n "$(git status --porcelain data/las-conferences-events.json data/las-conferences-events.xml)" ]; then
             echo "changed=true" >> $GITHUB_OUTPUT
           else
             echo "changed=false" >> $GITHUB_OUTPUT
@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "las-conferences-sync[bot]"
           git config user.email "bot@largeagentsystems.org"
-          git add data/las-conferences-events.json
+          git add data/las-conferences-events.json data/las-conferences-events.xml
           COUNT=$(jq 'length' data/las-conferences-events.json)
           git commit -m "chore: sync events from las-conferences ($COUNT events) [skip ci]"
           git push
